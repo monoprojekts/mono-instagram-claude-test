@@ -50,5 +50,19 @@
     "mediaId": "18022423907976351",
     "permalink": "https://www.instagram.com/reel/DhnrggWAtqS/",
     "publishedAt": "2026-12-31T16:41:56+0000"
+  },
+  {
+    "id": "018-trick-fives",
+    "number": 18,
+    "format": "trick",
+    "params": {
+      "start": "fast",
+      "trick": "fives"
+    },
+    "experiment": "E10",
+    "duration": 20.77,
+    "status": "publishing",
+    "slot": "2026-12-31-e",
+    "claimedAt": "2026-12-31T20:11:00.112Z"
   }
 ]
