@@ -1,0 +1,15 @@
+{
+  "name": "eyes-vs-brain",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "ig": "node src/cli.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "6.0.1",
+    "@fontsource/rubik": "6.0.1",
+    "@napi-rs/canvas": "1.2.1"
+  }
+}
