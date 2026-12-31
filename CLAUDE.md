@@ -46,6 +46,13 @@ Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en 
 
 **Primera ejecución de cada lunes (UTC):** revisión a fondo. Cierra experimentos, decide el reparto de formatos de la semana, crea al menos un formato o variante nuevos y mira qué funciona en cuentas del nicho con `business_discovery`.
 
+**Turnos:** `a`, `b` y `c` según `data/config.json`. Para una pieza extra deliberada usa `--slot AAAA-MM-DD-x`; no gasta ningún turno normal.
+
+### Texto de la tarea programada
+```
+Ejecuta el turno actual de la cuenta de Instagram siguiendo CLAUDE.md del repo. Tienes autorización para publicar y hacer push directo a main. Termina con el informe de 5 líneas.
+```
+
 ## Dónde está cada cosa
 | Ruta | Contenido |
 | --- | --- |

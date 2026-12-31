@@ -9,6 +9,8 @@
 - La API no permite programar publicaciones: hace falta una ejecución por turno.
 - Un secreto de red nuevo puede tardar 1–2 minutos en activarse.
 - Límites: 100 publicaciones por la API cada 24 h, 400 contenedores cada 24 h, los contenedores caducan a las 24 h.
+- Publicar un reel tarda alrededor de un minuto entre la reserva y el enlace (001, 2026-12-31). Repetir la orden no duplicó.
+- `follows_and_unfollows` no llega con la cuenta a 0 seguidores: el crecimiento se mide con `followers_count`.
 - `ig_reels_avg_watch_time` se interpreta en milisegundos. **Confirmar con la primera pieza.**
 
 ## Contenido
