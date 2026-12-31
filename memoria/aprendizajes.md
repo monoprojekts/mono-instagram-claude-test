@@ -23,10 +23,11 @@
 - En `track`, la respuesta no puede repetirse entre niveles: parece amañado.
 
 ## Público
-Sin conclusiones todavía: 2 piezas y menos de 24 h. Primeras observaciones (2026-12-31, 16:20 UTC):
+Sin conclusiones todavía: ninguna pieza llega a 24 h. Primeras observaciones (2026-12-31, 16:20 UTC, ampliadas a las 20:10):
 - **Hay un primer reparto y luego se frena.** 001 llegó a 148 cuentas en 1 h 25 min y a 160 a las 3 h; después no creció. 002 llegó a 118 en 1 h 40 min y a 120 a las 4 h. Partían de 0 seguidores.
 - **Saltos en 3 s:** 56 % (001) y 51 % (002). Es lo primero que hay que atacar: ver E7.
 - **% visto:** 44 % (`track`, 31 s) frente a 73 % (`illusion`, 20 s). Puede deberse a la duración y no al formato.
-- 0 compartidos y 0 guardados en ambas. A las 16:41 UTC el alcance seguía igual (160 y 120): casi 6 h y 4,5 h después de publicarse.
+- 0 compartidos y 0 guardados en ambas. A las 16:41 UTC el alcance seguía igual (160 y 120): casi 6 h y 4,5 h después de publicarse. A las 20:10 UTC, 160 y 121.
+- **003 (`cups`, 27 s, arranque rápido) a las 3 h 30 min:** 115 cuentas, 44 % de saltos, 50 % visto y el primer guardado. Mismo reparto inicial que las anteriores, de unas 115–160 cuentas.
 - **Seguidores por visualización, según el tipo de cuenta** (cuentas pequeñas y activas, 2026-12-31): juegos visuales `eyetest.daily` 0,06 % y `looktwice.daily` 0,07 %; aprendizaje `learnpython.daily` 0,34 % (117 seguidores, 44 publicaciones desde el 2026-12-11, mediana de 623). **Aprender convertiría unas 5 veces mejor, pero es una sola cuenta** y no sabemos si ya tenía seguidores antes: es una pista, no una conclusión.
 - Lo más visto de `eyetest.daily` es el cálculo mental por rondas: 16.432, 10.815 y 9.130 visualizaciones frente a una mediana de unas 1.850.
