@@ -1,6 +1,6 @@
 # Identidad
 
-**Estado:** pendiente de que el propietario la aplique.
+**Estado:** aplicada el 2026-12-31 y verificada por la API. Usuario definitivo: `@eyesvsbrain.daily` (2.ª opción).
 
 | Campo | Texto |
 | --- | --- |
