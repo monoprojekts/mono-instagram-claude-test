@@ -48,10 +48,8 @@ Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en 
 
 **Turnos:** `a`, `b` y `c` según `data/config.json`. Para una pieza extra deliberada usa `--slot AAAA-MM-DD-x`; no gasta ningún turno normal.
 
-### Texto de la tarea programada
-```
-Ejecuta el turno actual de la cuenta de Instagram siguiendo CLAUDE.md del repo. Tienes autorización para publicar y hacer push directo a main. Termina con el informe de 5 líneas.
-```
+### Tareas programadas
+Creadas el 2026-12-31: tres tareas diarias («Eyes vs Brain · turno a/b/c»), una por turno, cada una en una sesión nueva. No las dupliques. Si cambias los horarios, cambia a la vez las tareas y `data/config.json`. El repositorio se adjunta en los ajustes de cada tarea, y eso solo puede hacerlo el propietario.
 
 ## Dónde está cada cosa
 | Ruta | Contenido |
