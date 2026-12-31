@@ -38,7 +38,7 @@
 | `count` | Cuenta lo que queda en la caja | Comentarios con el número |
 
 ## Ritmo
-- **5 reels al día**, uno por ejecución: 02:10, 12:10, 17:40, 20:10 y 23:10 UTC. Cubre de la mañana a la noche en EE. UU. y la tarde y noche en Europa. Decidido con el propietario el 2026-12-31 (empezó en 3), a sabiendas de que gasta más uso de su plan. Subir de 5 exige preguntarle.
+- **5 reels al día**, uno por ejecución: 02:10, 12:10, 16:40, 20:10 y 23:10 UTC. Cubre de la mañana a la noche en EE. UU. y la tarde y noche en Europa. Decidido con el propietario el 2026-12-31 (empezó en 3), a sabiendas de que gasta más uso de su plan. Subir de 5 exige preguntarle.
 - **Por qué más:** publicar más se asocia con crecer más ([Buffer](https://buffer.com/resources/how-often-to-post-on-instagram/), 2,1 millones de publicaciones: 0,66 % de crecimiento mediano con 10 o más por semana frente a 0,12 % con 1 o 2) y no se vio caída por reel con 11–20 por semana ([Virlo](https://virlo.ai/blog/how-often-should-i-post-on-instagram), 498 cuentas). Por encima de 20 no encontramos datos: lo mide E6.
 - Los estudios de horarios se contradicen entre sí ([Buffer](https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram), [Later](https://later.com/blog/best-time-to-post-on-instagram/)), así que decidirán nuestros datos (E5).
 - 35 piezas por semana entre 7 formatos dan 5 por formato: lo justo para decidir rápido.

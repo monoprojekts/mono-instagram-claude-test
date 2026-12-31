@@ -46,10 +46,10 @@ Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en 
 
 **Primera ejecución de cada lunes (UTC):** revisión a fondo. Cierra experimentos, decide el reparto de formatos de la semana, crea al menos un formato o variante nuevos y mira qué funciona en cuentas del nicho con `business_discovery`.
 
-**Turnos:** cinco al día, `d` 02:10, `a` 12:10, `b` 17:40, `e` 20:10 y `c` 23:10 UTC, según `data/config.json`. Para una pieza extra deliberada usa `--slot AAAA-MM-DD-x`; no gasta ningún turno normal.
+**Turnos:** cinco al día, `d` 02:10, `a` 12:10, `b` 16:40, `e` 20:10 y `c` 23:10 UTC, según `data/config.json`. Para una pieza extra deliberada usa `--slot AAAA-MM-DD-x`; no gasta ningún turno normal.
 
 ### Tareas programadas
-Creadas el 2026-12-31: tres tareas que cubren los cinco turnos, cada ejecución en una sesión nueva: una para `d` y `a` (`10 2,12 * * *`), otra para `b` (`40 17 * * *`) y otra para `e` y `c` (`10 20,23 * * *`). Los cinco turnos están activos desde el 2026-12-31, tras comprobar que el primer turno autónomo publicó bien. No las dupliques. Si cambias los horarios, cambia a la vez las tareas y `data/config.json`. El repositorio se adjunta en los ajustes de cada tarea, y eso solo puede hacerlo el propietario.
+Creadas el 2026-12-31: tres tareas que cubren los cinco turnos, cada ejecución en una sesión nueva: una para `d` y `a` (`10 2,12 * * *`), otra para `b` (`40 16 * * *`) y otra para `e` y `c` (`10 20,23 * * *`). Los cinco turnos están activos desde el 2026-12-31, tras comprobar que el primer turno autónomo publicó bien. No las dupliques. Si cambias los horarios, cambia a la vez las tareas y `data/config.json`. El repositorio se adjunta en los ajustes de cada tarea, y eso solo puede hacerlo el propietario.
 
 ## Dónde está cada cosa
 | Ruta | Contenido |
