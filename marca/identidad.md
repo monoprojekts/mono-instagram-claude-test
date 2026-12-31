@@ -18,6 +18,16 @@ New visual tests every day
 Comment your score. Challenge a friend.
 ```
 
+## Cambios previstos (2026-12-31)
+- **Usuario y foto: no tocar.** El usuario va grabado en el cierre de todos los vídeos ya renderizados, y no hay datos que señalen a la foto.
+- **Descripción propuesta al propietario** por la serie de trucos (E10); pendiente de que la aplique a mano:
+```
+👁️ Your eyes vs your brain 🧠
+Daily visual tests + mental math tricks
+Save the trick. Challenge a friend.
+```
+- **Nombre visible:** decidir con el resultado de E10 (2027-01-06). Si pasa: `Eyes vs Brain | Math Tricks & Brain Games`. Si falla, se queda y la descripción vuelve a la anterior.
+
 ## Estilo
 - **Tipografía:** Dela Gothic One (títulos) y Rubik ExtraBold (etiquetas). Licencia OFL.
 - **Color:** un fondo plano y saturado por pieza. Amarillo `#FFD404`, violeta `#5A31F4`, menta `#12C9A0`, crema `#FFF6E3`, tinta `#15121A`, rojo `#FF2E4C` solo para la solución.
