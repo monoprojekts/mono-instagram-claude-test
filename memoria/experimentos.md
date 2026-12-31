@@ -7,7 +7,7 @@
 | E3 | En `odd`, el color frena más el pulgar que los ojos | 012 frente a 004 | 3 parejas | Preparado |
 | E4 | Encuesta en la descripción («Did you keep it?») sube comentarios e interacción | Desde la semana 2 | 5 con y 5 sin | Pendiente |
 | E5 | El turno de las 23:10 UTC rinde más que los demás | Todas | 8 piezas por turno | Preparado |
-| E6 | Con 5 reels al día la mediana por reel aguanta | Todas desde que se activen `d` y `e` | A los 7 días: si la mediana (48 h) cae más de un 30 % respecto a las primeras 10 piezas, volver a 3; si aguanta, proponer subir | Pendiente de activar |
+| E6 | Con 5 reels al día la mediana por reel aguanta | Todas desde que se activen `d` y `e` | A los 7 días: si la mediana (48 h) cae más de un 30 % respecto a las primeras 10 piezas, volver a 3; si aguanta, proponer subir | **En marcha** desde el 2026-12-31 (turno `e`); revisar el 2027-01-07 |
 
 ## Ideas en espera
 - Ilusiones: ceguera inducida por movimiento, café wall, Müller-Lyer en movimiento, Ponzo.

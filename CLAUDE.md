@@ -49,7 +49,7 @@ Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en 
 **Turnos:** cinco al día, `d` 02:10, `a` 12:10, `b` 17:40, `e` 20:10 y `c` 23:10 UTC, según `data/config.json`. Para una pieza extra deliberada usa `--slot AAAA-MM-DD-x`; no gasta ningún turno normal.
 
 ### Tareas programadas
-Creadas el 2026-12-31: tres tareas que cubren los cinco turnos, cada ejecución en una sesión nueva: una para `d` y `a` (`10 2,12 * * *`), otra para `b` (`40 17 * * *`) y otra para `e` y `c` (`10 20,23 * * *`). Los turnos `d` y `e` se activan cuando el primer turno autónomo (`a` del 2026-12-31) salga bien; hasta entonces solo corren `a`, `b` y `c`. No las dupliques. Si cambias los horarios, cambia a la vez las tareas y `data/config.json`. El repositorio se adjunta en los ajustes de cada tarea, y eso solo puede hacerlo el propietario.
+Creadas el 2026-12-31: tres tareas que cubren los cinco turnos, cada ejecución en una sesión nueva: una para `d` y `a` (`10 2,12 * * *`), otra para `b` (`40 17 * * *`) y otra para `e` y `c` (`10 20,23 * * *`). Los cinco turnos están activos desde el 2026-12-31, tras comprobar que el primer turno autónomo publicó bien. No las dupliques. Si cambias los horarios, cambia a la vez las tareas y `data/config.json`. El repositorio se adjunta en los ajustes de cada tarea, y eso solo puede hacerlo el propietario.
 
 ## Dónde está cada cosa
 | Ruta | Contenido |
