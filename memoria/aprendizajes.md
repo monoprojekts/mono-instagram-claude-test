@@ -13,6 +13,7 @@
 - `follows_and_unfollows` no llega con la cuenta a 0 seguidores: el crecimiento se mide con `followers_count`.
 - `ig_reels_avg_watch_time` viene en milisegundos: 001 dio 13255 para un vídeo de 30,57 s (2026-12-31).
 - El primer turno autónomo (`a` del 2026-12-31) publicó 002 sin incidencias y `verify` salió limpio.
+- **Cupo de consultas (error 4, «Application request limit reached»):** el 2026-12-31, unas 250 consultas de `business_discovery` en menos de media hora lo agotaron. Es un límite técnico, no una sanción, pero bloquea también la publicación. Máximo 40 cuentas por ejecución, nunca en la hora anterior a un turno, y si aparece, dejar de consultar: insistir lo alarga.
 
 ## Contenido
 - El primer fotograma no puede estar vacío: hay una prueba automática que lo vigila.
@@ -26,3 +27,5 @@ Sin conclusiones todavía: 2 piezas y menos de 24 h. Primeras observaciones (202
 - **Saltos en 3 s:** 56 % (001) y 51 % (002). Es lo primero que hay que atacar: ver E7.
 - **% visto:** 44 % (`track`, 31 s) frente a 73 % (`illusion`, 20 s). Puede deberse a la duración y no al formato.
 - 0 compartidos y 0 guardados en ambas. A las 16:41 UTC el alcance seguía igual (160 y 120): casi 6 h y 4,5 h después de publicarse.
+- **Seguidores por visualización, según el tipo de cuenta** (cuentas pequeñas y activas, 2026-12-31): juegos visuales `eyetest.daily` 0,06 % y `looktwice.daily` 0,07 %; aprendizaje `learnpython.daily` 0,34 % (117 seguidores, 44 publicaciones desde el 2026-12-11, mediana de 623). **Aprender convertiría unas 5 veces mejor, pero es una sola cuenta** y no sabemos si ya tenía seguidores antes: es una pista, no una conclusión.
+- Lo más visto de `eyetest.daily` es el cálculo mental por rondas: 16.432, 10.815 y 9.130 visualizaciones frente a una mediana de unas 1.850.
