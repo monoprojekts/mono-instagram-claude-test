@@ -1,0 +1,19 @@
+# Aprendizajes
+
+## API (comprobado el 2026-12-31 con contenedores sin publicar)
+- Los MP4 servidos desde `raw.githubusercontent.com` funcionan aunque lleguen como `application/octet-stream`. Tardan segundos en procesarse.
+- `is_ai_generated` se acepta con Unified Login, aunque la documentación no lo mencione.
+- `poll_attachment` e `is_comment_prompt_used` se aceptan al crear el contenedor. Falta confirmar que aparezcan al publicar: mirar `addOnError` en el historial.
+- `trial_params` falla con 10/2207081: la cuenta no llega al mínimo de seguidores.
+- `business_discovery` devuelve `view_count` de otras cuentas profesionales. No encuentra cuentas personales, así que no sirve para saber si un usuario está libre.
+- La API no permite programar publicaciones: hace falta una ejecución por turno.
+- Un secreto de red nuevo puede tardar 1–2 minutos en activarse.
+- Límites: 100 publicaciones por la API cada 24 h, 400 contenedores cada 24 h, los contenedores caducan a las 24 h.
+- `ig_reels_avg_watch_time` se interpreta en milisegundos. **Confirmar con la primera pieza.**
+
+## Contenido
+- El primer fotograma no puede estar vacío: hay una prueba automática que lo vigila.
+- En `track`, la respuesta no puede repetirse entre niveles: parece amañado.
+
+## Público
+Sin datos todavía.

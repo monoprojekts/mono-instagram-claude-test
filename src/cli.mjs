@@ -56,6 +56,16 @@ const cmds = {
       console.log(`${p.id}: ${r.duration.toFixed(1)} s · ${(r.bytes / 1e6).toFixed(1)} MB · ${r.width}x${r.height} ${r.vcodec}/${r.acodec} · respuesta: ${r.answer}`);
     }
   },
+  /** Tira de fotogramas para revisar a ojo antes de publicar: .tmp/<id>.png */
+  async sheet() {
+    const { buildScene } = await import('./render.mjs'), { createCanvas } = await import('@napi-rs/canvas');
+    fs.mkdirSync(path.join(ROOT, '.tmp'), { recursive: true });
+    for (const p of args.length ? args.map(find) : pending()) {
+      const s = await buildScene(p, config), n = 8, cv = createCanvas(1080, 1920), x = cv.getContext('2d'), o = createCanvas(n * 280, 490), y = o.getContext('2d');
+      for (let i = 0; i < n; i++) { x.globalAlpha = 1; s.draw(x, Math.min(s.duration - 0.1, (s.duration * i) / (n - 1))); y.drawImage(cv, i * 280 + 5, 5, 270, 480); }
+      fs.writeFileSync(path.join(ROOT, '.tmp', `${p.id}.png`), o.toBuffer('image/png')); console.log(`.tmp/${p.id}.png · respuesta: ${s.answer}`);
+    }
+  },
   async publish() {
     if (git.branch() !== 'main') throw new Error('Publica siempre desde main');
     git.pull();

@@ -14,6 +14,7 @@ export function validate(post) {
   if (c.length > 2200) errs.push('descripción de más de 2200 caracteres');
   if ((c.match(/(^|\s)#[a-z]/gi) ?? []).length > 5) errs.push('más de 5 hashtags');
   if (/@\w/.test(c)) errs.push('la descripción menciona a otra cuenta');
+  if (post.poll && (post.commentPrompt || Object.values(post.poll).some((v) => !v || v.length > 25) || !post.poll.option_a || !post.poll.option_b)) errs.push('encuesta no válida');
   if (post.realisticAi && post.aiLabel !== true) errs.push('contenido realista con IA sin etiqueta');
   return errs;
 }
@@ -59,7 +60,7 @@ export async function publishPost({ post, slot, posts, account, api, store, urls
 
   try {
     if (!rec.containerId) {
-      const c = await api.createReel(account.id, { video_url: urls.video, cover_url: urls.cover, caption: fullCaption(post), audio_name: post.audioName, is_ai_generated: post.aiLabel === true ? true : undefined });
+      const c = await api.createReel(account.id, { video_url: urls.video, cover_url: urls.cover, caption: fullCaption(post), audio_name: post.audioName, is_ai_generated: post.aiLabel === true ? true : undefined, poll_attachment: post.poll, is_comment_prompt_used: post.commentPrompt === true ? true : undefined });
       rec.containerId = c.id;
       store.save(posts, `Guarda el contenedor de ${post.id}`);
     }
@@ -71,7 +72,10 @@ export async function publishPost({ post, slot, posts, account, api, store, urls
       await sleep(5000);
     }
     let id;
-    try { id = (await api.publish(account.id, rec.containerId)).id; }
+    try {
+      const r = await api.publish(account.id, rec.containerId); id = r.id;
+      if (r.caption_add_on_attachment_status) { rec.addOnError = r.caption_add_on_attachment_status; log(`El añadido no se adjuntó: ${rec.addOnError}`); }
+    }
     catch (e) {
       // Una respuesta perdida no significa que no se haya publicado: se comprueba en la cuenta real.
       if (isRestriction(e)) throw e;

@@ -84,3 +84,9 @@ test('la marca #001 no se confunde con #0012', () => {
   assert.equal(findLive([{ caption: 'Test #0012' }], post), undefined);
   assert.ok(findLive([{ caption: 'x\n\nTest #001\n#a' }], post));
 });
+test('la encuesta se envía y se valida', async () => {
+  const w = world(), poll = { option_a: 'Yes', option_b: 'No' };
+  await w.run({ post: { ...post, poll } });
+  assert.deepEqual(w.containers.c1.p.poll_attachment, poll);
+  assert.match(validate({ ...post, poll: { option_a: 'x'.repeat(26), option_b: 'No' } }).join(), /encuesta/);
+});
