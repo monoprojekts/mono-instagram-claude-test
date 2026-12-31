@@ -32,5 +32,19 @@
     "mediaId": "18135970846864514",
     "permalink": "https://www.instagram.com/reel/DhnMm_ii-pW/",
     "publishedAt": "2026-12-31T12:11:41+0000"
+  },
+  {
+    "id": "003-cups-classic",
+    "number": 3,
+    "format": "cups",
+    "params": {
+      "start": "fast",
+      "preset": "classic"
+    },
+    "experiment": "E1",
+    "duration": 26.77,
+    "status": "publishing",
+    "slot": "2026-12-31-b",
+    "claimedAt": "2026-12-31T16:41:09.897Z"
   }
 ]
