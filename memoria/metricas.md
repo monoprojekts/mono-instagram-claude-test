@@ -2,17 +2,17 @@
 
 > Generado por `npm run ig -- metrics`. No editar a mano.
 
-- **Actualizado:** 2026-12-31T12:28:14.578Z
+- **Actualizado:** 2026-12-31T16:20:11.075Z
 - **Seguidores:** 0 (+0 en los últimos 7 días)
 - **Publicaciones:** 2
-- **Últimas 24 h:** views 169 · reach 154 · accounts_engaged 1 · total_interactions 1 · likes 0 · comments 1 · saves 0 · shares 0 · profile_links_taps 0
+- **Últimas 24 h:** views 324 · reach 276 · accounts_engaged 3 · total_interactions 3 · likes 1 · comments 1 · saves 0 · shares 0 · profile_links_taps 0
 
 ## Por pieza
 
 | # | Formato | Publicada | Visualiz. | Alcance | Compart. | Guard. | Me gusta | Coment. | % visto | Saltos 3 s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [002-illusion-lilac](https://www.instagram.com/reel/DhnMm_ii-pW/) | illusion | 2026-12-31T12:11 | 0 | 0 | 0 | 0 | 0 | 0 | – | – |
-| [001-track-classic](https://www.instagram.com/reel/DhnCtEvzcwE/) | track | 2026-12-31T10:45 | 172 | 154 | 0 | 0 | 0 | 1 | 43.7 % | 55.2 |
+| [002-illusion-lilac](https://www.instagram.com/reel/DhnMm_ii-pW/) | illusion | 2026-12-31T12:11 | 155 | 120 | 0 | 0 | 1 | 0 | 72.8 % | 50.8 |
+| [001-track-classic](https://www.instagram.com/reel/DhnCtEvzcwE/) | track | 2026-12-31T10:45 | 175 | 160 | 0 | 0 | 0 | 1 | 43.7 % | 56.1 |
 
 ## Comparativas (solo piezas con 24 h o más: 0)
 

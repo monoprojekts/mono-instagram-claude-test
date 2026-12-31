@@ -19,4 +19,8 @@
 - En `track`, la respuesta no puede repetirse entre niveles: parece amañado.
 
 ## Público
-Sin conclusiones todavía. Primer dato: 001 llegó a 148 cuentas en 1 h 25 min partiendo de 0 seguidores, con 43 % visto y 0 compartidos. Es una sola pieza y con menos de 24 h.
+Sin conclusiones todavía: 2 piezas y menos de 24 h. Primeras observaciones (2026-12-31, 16:20 UTC):
+- **Hay un primer reparto y luego se frena.** 001 llegó a 148 cuentas en 1 h 25 min y a 160 a las 3 h; después no creció. 002 llegó a 118 en 1 h 40 min y a 120 a las 4 h. Partían de 0 seguidores.
+- **Saltos en 3 s:** 56 % (001) y 51 % (002). Es lo primero que hay que atacar: ver E7.
+- **% visto:** 44 % (`track`, 31 s) frente a 73 % (`illusion`, 20 s). Puede deberse a la duración y no al formato.
+- 0 compartidos y 0 guardados en ambas.
