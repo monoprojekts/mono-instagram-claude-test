@@ -6,7 +6,7 @@ const PRESETS = {
   classic: [{ n: 3, k: 5, s: 0.46 }, { n: 3, k: 9, s: 0.31 }, { n: 4, k: 11, s: 0.26 }],
   short: [{ n: 4, k: 14, s: 0.27 }],
 };
-const Y = 1090, SHOW = 1.7, ASK = 2.4, REV = 1.5, END = 2.3;
+const Y = 1090, SHOW = 1.5, ASK = 2.4, REV = 1.5, END = 2.3;
 
 const mix = (a, b, k) => '#' + [1, 3, 5].map((i) => Math.round(lerp(parseInt(a.slice(i, i + 2), 16), parseInt(b.slice(i, i + 2), 16), k)).toString(16).padStart(2, '0')).join('');
 
@@ -32,14 +32,16 @@ export function shuffleCups(rand, n, k, start) {
 }
 
 export function build({ rand, params, handle }) {
-  const levels = PRESETS[params.preset ?? 'classic'], color = C[params.color ?? 'sky'], events = [{ t: 0.05, type: 'pop' }], parts = [];
+  const levels = PRESETS[params.preset ?? 'classic'], color = C[params.color ?? 'sky'], events = [{ t: 0.05, type: 'pop' }], parts = [], fast = params.start !== 'normal';
   let t = 0;
   levels.forEach((lv, i) => {
     let start, r; do { start = rand.int(0, lv.n - 1); r = shuffleCups(rand, lv.n, lv.k, start); } while (r.end === start || r.end === parts.at(-1)?.end);
-    const move = t + SHOW, ask = move + lv.k * lv.s + 0.15;
-    parts.push({ t0: t, lv, i, start, ...r, move, ask, rev: ask + ASK, fin: ask + ASK + REV });
+    const quick = fast && i === 0, show = quick ? 1.3 : SHOW, move = t + show, ask = move + lv.k * lv.s + 0.15;
+    parts.push({ t0: t, quick, lv, i, start, ...r, move, ask, rev: ask + ASK, fin: ask + ASK + REV });
     if (i) events.push({ t, type: 'level' });
-    events.push({ t: t + 1.25, type: 'knock', f: 260, g: 0.2 });
+    // Arranque rápido: caen primero los vasos vacíos (se ve que solo hay una bola) y al final el de la bola.
+    if (quick) events.push({ t: t + 0.36, type: 'knock', f: 330, g: 0.2 });
+    events.push({ t: quick ? move - 0.22 : move - 0.45, type: 'knock', f: 260, g: 0.2 });
     r.seq.forEach((_, k) => events.push({ t: move + k * lv.s, type: 'knock', f: 300 + (k % 3) * 60, g: 0.13, pan: k % 2 ? 0.4 : -0.4 }));
     for (let k = 0; k < 3; k++) events.push({ t: ask + k * 0.8, type: 'tick' });
     events.push({ t: ask + ASK, type: 'ding' });
@@ -47,16 +49,16 @@ export function build({ rand, params, handle }) {
   });
   events.push({ t, type: 'low' });
   return {
-    duration: t + END, cover: 0.6, events, bed: { to: t + END, g: 0.75, bpm: 120 }, answer: parts.map((p) => p.end + 1).join(', '),
+    duration: t + END, cover: 0, events, bed: { to: t + END, g: 0.75, bpm: 120 }, answer: parts.map((p) => p.end + 1).join(', '),
     draw(x, now) {
       const p = parts.find((q) => now < q.fin);
       if (!p) return endCard(x, now - t, { color, handle, title: params.endTitle ?? (levels.length > 1 ? `How many\nout of ${levels.length}?` : 'Did you\nfind it?') });
       const { n, s } = p.lv, gap = n === 3 ? 310 : 245, sc = n === 3 ? 1 : 0.8, pos = (k) => W / 2 + (k - (n - 1) / 2) * gap;
       const asking = now >= p.ask, rev = now >= p.rev;
       bg(x, color);
-      header(x, { label: levels.length > 1 ? `LEVEL ${p.i + 1} OF ${levels.length}` : 'FOCUS TEST', title: rev ? `Cup ${p.end + 1}!` : asking ? 'Where is it?' : now < p.move ? (p.i ? 'Again. Faster.' : params.hook ?? 'Watch the ball') : "Don't blink" });
+      header(x, { label: levels.length > 1 ? `LEVEL ${p.i + 1} OF ${levels.length}` : 'FOCUS TEST', title: rev ? `Cup ${p.end + 1}!` : asking ? 'Where is it?' : now < p.move + (p.i ? 0 : 1.2) ? (p.i ? 'Again. Faster.' : params.hook ?? 'Watch the ball') : "Don't blink" });
       x.fillStyle = 'rgba(21,18,26,0.12)'; x.beginPath(); x.roundRect(60, Y - 20, W - 120, 60, 30); x.fill();
-      const lift = now < p.move ? 1 - easeOut((now - p.t0 - 0.95) / 0.3) : 0, rl = rev ? easeBack((now - p.rev) / 0.35) : 0;
+      const lift = now < p.move ? 1 - easeOut(p.quick ? (now - p.move + 0.48) / 0.28 : (now - p.move + 0.75) / 0.3) : 0, empty = p.quick && now < p.move ? 1 - easeOut((now - p.t0 - 0.1) / 0.28) : 0, rl = rev ? easeBack((now - p.rev) / 0.35) : 0;
       const ball = now < p.move ? p.start : rev ? p.end : -1;
       if (ball >= 0) disc(x, pos(ball), Y - 58 * sc, 58 * sc, C.red);
       const step = clamp((now - p.move) / s, 0, p.seq.length), k = Math.min(Math.floor(step), p.seq.length - 1), u = now < p.move ? 0 : clamp(step - k);
@@ -66,7 +68,7 @@ export function build({ rand, params, handle }) {
         let cx = pos(q), dy = 0, z = 0;
         if (active && q === mv[0]) { cx = lerp(pos(q), pos(mv[1]), e); z = Math.sin(e * Math.PI); dy = z * 95; }
         if (active && q === mv[1]) { cx = lerp(pos(q), pos(mv[0]), e); z = -Math.sin(e * Math.PI); dy = z * 75; }
-        const up = q === ball ? (now < p.move ? lift : rl) * 230 : 0;
+        const up = (q === ball ? (now < p.move ? lift : rl) : empty) * 230;
         list.push({ q, cx, cy: Y + dy - up, z });
       }
       for (const c of list.sort((a, b) => a.z - b.z)) {

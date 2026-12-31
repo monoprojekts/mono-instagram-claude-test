@@ -42,7 +42,7 @@ export async function publishPost({ post, slot, posts, account, api, store, urls
   // Reserva reciente de otra ejecución que puede seguir viva.
   if (rec?.status === 'publishing' && Date.parse(now()) - Date.parse(rec.claimedAt) < 15 * 6e4) return { result: 'in-progress', post: rec };
 
-  if (!rec) { rec = { id: post.id, number: post.number, format: post.format, params: post.params, experiment: post.experiment, duration: post.duration }; posts.push(rec); }
+  if (!rec) { rec = { id: post.id, number: post.number, format: post.format, params: { start: 'fast', ...post.params }, experiment: post.experiment, duration: post.duration }; posts.push(rec); }
   const live = findLive(await api.media(account.id), post);
   if (live) { rec.slot ??= slot; return finish(live.id, true); }
 

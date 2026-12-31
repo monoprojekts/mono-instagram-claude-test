@@ -16,6 +16,8 @@
 
 ## Contenido
 - El primer fotograma no puede estar vacío: hay una prueba automática que lo vigila.
+- Acelerar el arranque puede romper el juego: en `cups` la bola llegó a verse solo 0,2 s. Hay una prueba automática que exige 0,7 s.
+- `breathing`, `tusi`, `steps` y `ebbinghaus` ya se movían desde el primer fotograma: para ellas el arranque rápido no cambia casi nada, así que la tabla «Arranque» excluye las ilusiones.
 - En `track`, la respuesta no puede repetirse entre niveles: parece amañado.
 
 ## Público

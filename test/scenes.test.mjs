@@ -68,3 +68,22 @@ test('count: el total es la suma real y la caja nunca queda en negativo', () => 
     assert.equal(n, total);
   }
 });
+test('arranque rápido: algo se mueve de forma visible en el primer medio segundo', async () => {
+  for (const p of all) {
+    const s = await buildScene({ id: 't3', ...p, params: { ...p.params, start: 'fast' } }), cv = createCanvas(1080, 1920), x = cv.getContext('2d');
+    const px = (t) => { s.draw(x, t); return x.getImageData(60, 520, 960, 920).data; };
+    const a = px(0), b = px(0.5); let n = 0, all_ = 0;
+    for (let i = 0; i < a.length; i += 80) { all_++; if (Math.abs(a[i] - b[i]) + Math.abs(a[i + 1] - b[i + 1]) + Math.abs(a[i + 2] - b[i + 2]) > 40) n++; }
+    assert.ok(n / all_ > 0.01, `${p.format}/${p.params?.kind ?? p.params?.preset ?? ''}: ${(100 * n / all_).toFixed(2)} %`);
+  }
+});
+test('arranque rápido: la bola roja se ve al menos 0,7 s antes de esconderse (juego limpio)', async () => {
+  for (const p of all.filter((q) => ['cups', 'track'].includes(q.format))) {
+    const s = await buildScene({ id: 't4', ...p, params: { ...p.params, start: 'fast' } }), cv = createCanvas(1080, 1920), x = cv.getContext('2d');
+    for (const t of [0, 0.35, 0.7]) {
+      s.draw(x, t); const d = x.getImageData(0, 520, 1080, 920).data; let n = 0;
+      for (let i = 0; i < d.length; i += 4) if (d[i] === 255 && d[i + 1] === 46 && d[i + 2] === 76) n++;
+      assert.ok(n > 4000, `${p.format}/${p.params?.preset} en ${t} s: ${n} píxeles rojos`);
+    }
+  }
+});

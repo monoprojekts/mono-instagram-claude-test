@@ -50,7 +50,7 @@ const KINDS = {
   },
   // Cuadrado que "respira": gira a velocidad constante detrás de cuatro tapas.
   breathing({ params }) {
-    const side = 560, w = params.speed ?? 0.16, A = 6, B = 10.5, len = 15, cap = 372;
+    const side = 560, w = params.speed ?? 0.22, A = 6, B = 10.5, len = 15, cap = 372;
     return {
       color: 'mint', len, cover: 1, bed: { g: 0.7, bpm: 104 }, endTitle: 'It never\nchanged size', share: "Send it to someone\nwho won't believe it",
       events: [{ t: A, type: 'whoosh' }, { t: A + 0.6, type: 'ding' }, { t: B, type: 'whoosh' }],
@@ -67,7 +67,8 @@ const KINDS = {
     };
   },
   // Efecto Munker (Hans Munker, 1970): las rayas de delante tiñen bolas idénticas.
-  munker() {
+  munker({ params }) {
+    const fast = params.start !== 'normal';
     const A = 6, B = 11, len = 15.5, h = 14, top = 560, bot = 1420, st = ['#FF2E4C', '#12C24A', '#2F55FF'], ball = '#F7DCA8';
     const balls = [[300, 720, 0], [540, 720, 1], [780, 720, 2], [300, 990, 1], [540, 990, 2], [780, 990, 0], [300, 1260, 2], [540, 1260, 0], [780, 1260, 1]];
     return {
@@ -75,9 +76,10 @@ const KINDS = {
       events: [{ t: A, type: 'whoosh' }, { t: A + 0.7, type: 'ding' }, { t: B, type: 'whoosh' }],
       draw(x, t) {
         bg(x, C.ink);
-        header(x, { label: 'ILLUSION', pillBg: C.cream, pillText: C.ink, color: C.cream, size: 78, title: t < A ? 'How many colors\nare the balls?' : t < B ? 'One. They are all\nthe same.' : 'Stripes back.\nColors back.' });
+        header(x, { label: 'ILLUSION', pillBg: C.cream, pillText: C.ink, color: C.cream, size: 78, title: fast && t < 2.6 ? 'Same nine balls.\nWatch their color.' : t < A ? 'How many colors\nare the balls?' : t < B ? 'One. They are all\nthe same.' : 'Stripes back.\nColors back.' });
         const op = t < A ? 1 : t < B ? 1 - easeOut((t - A) / 0.7) : easeOut((t - B) / 0.7);
-        const lines = (only) => { for (let i = 0, y = top; y < bot; i++, y += h) if (only === undefined || i % 3 === only) { x.fillStyle = st[i % 3]; x.fillRect(80, y, 920, Math.min(h, bot - y)); } };
+        const edge = fast ? lerp(top + 300, bot + h, easeOut((t - 0.1) / 1)) : bot;
+        const lines = (only) => { for (let i = 0, y = top; y < Math.min(bot, edge); i++, y += h) if (only === undefined || i % 3 === only) { x.fillStyle = st[i % 3]; x.fillRect(80, y, 920, Math.min(h, bot - y)); } };
         x.globalAlpha = op; lines(); x.globalAlpha = 1;
         for (const [cx, cy, k] of balls) { disc(x, cx, cy, 104, ball); x.save(); x.beginPath(); x.arc(cx, cy, 105, 0, TAU); x.clip(); x.globalAlpha = op; lines(k); x.restore(); }
       },

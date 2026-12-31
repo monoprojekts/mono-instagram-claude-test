@@ -15,7 +15,7 @@ function shape(x, s, col, k) {
 }
 
 export function build({ rand, params, handle }) {
-  const color = C[params.color ?? 'cream'], cols = 4, rows = 5, WATCH = params.watch ?? 11, INTRO = 1.4, REV = 4.2, END = 2.3;
+  const color = C[params.color ?? 'cream'], cols = 4, rows = 5, fast = params.start !== 'normal', WATCH = params.watch ?? (fast ? 9 : 11), INTRO = fast ? 0.2 : 1.4, REV = 4.2, END = 2.3;
   const items = [];
   for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) items.push({ x: 190 + i * 233 + rand.range(-22, 22), y: 610 + j * 198 + rand.range(-18, 18), r: rand.range(62, 82), a: rand.range(-0.5, 0.5), kind: rand.int(0, 3), c: rand.int(0, PAL.length - 1) });
   const odd = rand.int(0, items.length - 1), o = items[odd];
@@ -32,12 +32,12 @@ export function build({ rand, params, handle }) {
       if (t >= E) return endCard(x, t - E, { color: C[params.endColor ?? 'sky'], handle, title: params.endTitle ?? 'Did you\ncatch it?', share: 'Send it to someone\nwho misses everything' });
       bg(x, color);
       const rev = t >= B + 0.9;
-      header(x, { label: 'ATTENTION TEST', size: 80, title: t < A + 2 ? (params.hook ?? 'One thing here\nwill change.') : t < B ? 'It is changing\nright now.' : rev ? 'This one.' : 'Did you see it?' });
+      header(x, { label: 'ATTENTION TEST', size: 80, title: t < A + 2 ? (params.hook ?? (fast ? 'One of these is\nchanging color.' : 'One thing here\nwill change.')) : t < B ? 'It is changing\nright now.' : rev ? 'This one.' : 'Did you see it?' });
       // En la revelación alterna despacio (1 Hz) entre antes y después.
       const k = t < B + 0.9 ? clamp((t - A) / WATCH) : (Math.sin((t - B - 0.9) * Math.PI * 1.4 + Math.PI / 2) + 1) / 2;
       items.forEach((s, i) => {
         x.globalAlpha = rev && i !== odd ? lerp(1, 0.18, easeOut((t - B - 0.9) / 0.25)) : 1;
-        shape(x, s, i === odd ? from.map((v, q) => lerp(v, to[q], k)) : PAL[s.c], 1);
+        shape(x, fast && t < B ? { ...s, a: s.a + Math.sin(t * 2.2 + i * 1.7) * 0.13 } : s, i === odd ? from.map((v, q) => lerp(v, to[q], k)) : PAL[s.c], 1);
         x.globalAlpha = 1;
       });
       if (rev) { x.strokeStyle = C.ink; x.lineWidth = 12; x.beginPath(); x.arc(o.x, o.y, lerp(240, 132, easeOut((t - B - 0.9) / 0.3)), 0, 7); x.stroke(); }
