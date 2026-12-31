@@ -11,11 +11,12 @@
 - Límites: 100 publicaciones por la API cada 24 h, 400 contenedores cada 24 h, los contenedores caducan a las 24 h.
 - Publicar un reel tarda alrededor de un minuto entre la reserva y el enlace (001, 2026-12-31). Repetir la orden no duplicó.
 - `follows_and_unfollows` no llega con la cuenta a 0 seguidores: el crecimiento se mide con `followers_count`.
-- `ig_reels_avg_watch_time` se interpreta en milisegundos. **Confirmar con la primera pieza.**
+- `ig_reels_avg_watch_time` viene en milisegundos: 001 dio 13255 para un vídeo de 30,57 s (2026-12-31).
+- El primer turno autónomo (`a` del 2026-12-31) publicó 002 sin incidencias y `verify` salió limpio.
 
 ## Contenido
 - El primer fotograma no puede estar vacío: hay una prueba automática que lo vigila.
 - En `track`, la respuesta no puede repetirse entre niveles: parece amañado.
 
 ## Público
-Sin datos todavía.
+Sin conclusiones todavía. Primer dato: 001 llegó a 148 cuentas en 1 h 25 min partiendo de 0 seguidores, con 43 % visto y 0 compartidos. Es una sola pieza y con menos de 24 h.
