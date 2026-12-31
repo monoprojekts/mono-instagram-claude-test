@@ -1,7 +1,7 @@
 {
   "001-track-classic": {
-    "at": "2026-12-31T16:40:56.296Z",
-    "views": 175,
+    "at": "2026-12-31T17:59:45.035Z",
+    "views": 176,
     "reach": 160,
     "viewers": 157,
     "likes": 0,
@@ -10,12 +10,12 @@
     "shares": 0,
     "reposts": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 13361,
-    "ig_reels_video_view_total_time": 2137900,
-    "reels_skip_rate": 56.1
+    "ig_reels_avg_watch_time": 13303,
+    "ig_reels_video_view_total_time": 2155215,
+    "reels_skip_rate": 56.3
   },
   "002-illusion-lilac": {
-    "at": "2026-12-31T16:40:56.296Z",
+    "at": "2026-12-31T17:59:45.035Z",
     "views": 155,
     "reach": 120,
     "viewers": 122,
@@ -25,8 +25,23 @@
     "shares": 0,
     "reposts": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 14251,
-    "ig_reels_video_view_total_time": 1752899,
+    "ig_reels_avg_watch_time": 14277,
+    "ig_reels_video_view_total_time": 1770413,
     "reels_skip_rate": 50.8
+  },
+  "003-cups-classic": {
+    "at": "2026-12-31T17:59:45.035Z",
+    "views": 133,
+    "reach": 108,
+    "viewers": 109,
+    "likes": 1,
+    "comments": 0,
+    "saved": 1,
+    "shares": 0,
+    "reposts": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 13489,
+    "ig_reels_video_view_total_time": 1483893,
+    "reels_skip_rate": 40
   }
 }

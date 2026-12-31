@@ -13,7 +13,7 @@
 - `follows_and_unfollows` no llega con la cuenta a 0 seguidores: el crecimiento se mide con `followers_count`.
 - `ig_reels_avg_watch_time` viene en milisegundos: 001 dio 13255 para un vídeo de 30,57 s (2026-12-31).
 - El primer turno autónomo (`a` del 2026-12-31) publicó 002 sin incidencias y `verify` salió limpio.
-- **Cupo de consultas (error 4, «Application request limit reached»):** el 2026-12-31, unas 250 consultas de `business_discovery` en menos de media hora lo agotaron. Es un límite técnico, no una sanción, pero bloquea también la publicación. Máximo 40 cuentas por ejecución, nunca en la hora anterior a un turno, y si aparece, dejar de consultar: insistir lo alarga.
+- **Cupo de consultas (error 4, «Application request limit reached»):** el 2026-12-31, unas 250 consultas de `business_discovery` en menos de media hora lo agotaron. Es un límite técnico, no una sanción, pero bloquea también la publicación. Máximo 40 cuentas por ejecución, nunca en la hora anterior a un turno, y si aparece, dejar de consultar: insistir lo alarga. Se recuperó solo en menos de una hora.
 - `follows` y `profile_visits` por pieza no existen para reels, solo para publicaciones normales e historias ([documentación](https://developers.facebook.com/documentation/instagram-platform/reference/instagram-media/insights)). Los seguidores solo se miden a nivel de cuenta.
 
 ## Contenido

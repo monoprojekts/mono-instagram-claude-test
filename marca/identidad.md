@@ -14,17 +14,17 @@
 **Descripción**
 ```
 👁️ Your eyes vs your brain 🧠
-New visual tests every day
-Comment your score. Challenge a friend.
+Daily visual tests + mental math tricks
+Save the trick. Challenge a friend.
 ```
 
 ## Cambios previstos (2026-12-31)
 - **Usuario y foto: no tocar.** El usuario va grabado en el cierre de todos los vídeos ya renderizados, y no hay datos que señalen a la foto.
-- **Descripción propuesta al propietario** por la serie de trucos (E10); pendiente de que la aplique a mano:
+- **Descripción:** cambiada por el propietario el 2026-12-31 por la serie de trucos (E10) y verificada por la API. La anterior era:
 ```
 👁️ Your eyes vs your brain 🧠
-Daily visual tests + mental math tricks
-Save the trick. Challenge a friend.
+New visual tests every day
+Comment your score. Challenge a friend.
 ```
 - **Nombre visible:** decidir con el resultado de E10 (2027-01-06). Si pasa: `Eyes vs Brain | Math Tricks & Brain Games`. Si falla, se queda y la descripción vuelve a la anterior.
 

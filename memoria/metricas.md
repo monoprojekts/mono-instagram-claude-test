@@ -2,17 +2,18 @@
 
 > Generado por `npm run ig -- metrics`. No editar a mano.
 
-- **Actualizado:** 2026-12-31T16:40:56.296Z
+- **Actualizado:** 2026-12-31T17:59:45.035Z
 - **Seguidores:** 0 (+0 en los últimos 7 días)
-- **Publicaciones:** 2
-- **Últimas 24 h:** views 324 · reach 276 · accounts_engaged 3 · total_interactions 3 · likes 1 · comments 1 · saves 0 · shares 0 · profile_links_taps 0
+- **Publicaciones:** 3
+- **Últimas 24 h:** views 448 · reach 389 · accounts_engaged 5 · total_interactions 5 · likes 2 · comments 1 · saves 1 · shares 0 · profile_links_taps 0
 
 ## Por pieza
 
 | # | Formato | Publicada | Visualiz. | Alcance | Compart. | Guard. | Me gusta | Coment. | % visto | Saltos 3 s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [002-illusion-lilac](https://www.instagram.com/reel/DhnMm_ii-pW/) | illusion | 2026-12-31T12:11 | 155 | 120 | 0 | 0 | 1 | 0 | 72.8 % | 50.8 |
-| [001-track-classic](https://www.instagram.com/reel/DhnCtEvzcwE/) | track | 2026-12-31T10:45 | 175 | 160 | 0 | 0 | 0 | 1 | 43.7 % | 56.1 |
+| [003-cups-classic](https://www.instagram.com/reel/DhnrggWAtqS/) | cups | 2026-12-31T16:41 | 133 | 108 | 0 | 1 | 1 | 0 | 50.4 % | 40 |
+| [002-illusion-lilac](https://www.instagram.com/reel/DhnMm_ii-pW/) | illusion | 2026-12-31T12:11 | 155 | 120 | 0 | 0 | 1 | 0 | 73.0 % | 50.8 |
+| [001-track-classic](https://www.instagram.com/reel/DhnCtEvzcwE/) | track | 2026-12-31T10:45 | 176 | 160 | 0 | 0 | 0 | 1 | 43.5 % | 56.3 |
 
 ## Comparativas (solo piezas con 24 h o más: 0)
 
