@@ -68,5 +68,20 @@
     "mediaId": "18204976561382169",
     "permalink": "https://www.instagram.com/reel/DhoDhKYsjsG/",
     "publishedAt": "2026-12-31T20:11:30+0000"
+  },
+  {
+    "id": "004-odd-eyes",
+    "number": 4,
+    "format": "odd",
+    "params": {
+      "start": "fast",
+      "kind": "eyes",
+      "color": "violet"
+    },
+    "experiment": "E1",
+    "duration": 24.97,
+    "status": "publishing",
+    "slot": "2026-12-31-c",
+    "claimedAt": "2026-12-31T23:11:07.677Z"
   }
 ]
