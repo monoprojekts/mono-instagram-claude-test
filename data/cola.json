@@ -125,7 +125,7 @@
     "seed": "005-track-short-b",
     "params": {
       "preset": "short",
-      "color": "mint",
+      "color": "yellow",
       "hook": "Nine balls.\nFollow the red one."
     },
     "experiment": "E2",
@@ -312,7 +312,7 @@
     "seed": "016-track-brutal",
     "params": {
       "preset": "brutal",
-      "color": "sky",
+      "color": "mint",
       "hook": "This one is faster.\nKeep the red ball."
     },
     "experiment": "E1",
