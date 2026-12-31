@@ -82,6 +82,7 @@
     "duration": 24.97,
     "status": "publishing",
     "slot": "2026-12-31-c",
-    "claimedAt": "2026-12-31T23:11:07.677Z"
+    "claimedAt": "2026-12-31T23:11:07.677Z",
+    "containerId": "18100327919222128"
   }
 ]
