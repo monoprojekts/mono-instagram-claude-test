@@ -11,7 +11,7 @@ if (isMain && process.env.HTTPS_PROXY && !process.env.NODE_USE_ENV_PROXY) {
 const { ROOT } = await import('./theme.mjs');
 const { read, write, append, git } = await import('./store.mjs');
 const { ig } = await import('./ig.mjs');
-const { publishPost, fullCaption, validate } = await import('./publish.mjs');
+const { publishPost, fullCaption, validate, choose } = await import('./publish.mjs');
 const M = await import('./metrics.mjs');
 
 const [cmd, ...rest] = process.argv.slice(2);
@@ -45,7 +45,7 @@ const cmds = {
   },
   async status() {
     const s = state(), slot = currentSlot(config.slots), used = posts().find((p) => p.slot === slot);
-    console.log(`Estado: ${s.paused ? `PAUSADO (${s.reason})` : 'activo'}\nTurno: ${slot} ${used ? `→ ${used.status} (${used.id})` : '→ libre'}\nPendientes: ${pending().map((p) => `${p.id}${fs.existsSync(media(p.id, 'mp4')) ? '' : ' (sin vídeo)'}`).join(', ') || 'ninguna'}`);
+    console.log(`Estado: ${s.paused ? `PAUSADO (${s.reason})` : 'activo'}\nTurno: ${slot} ${used ? `→ ${used.status} (${used.id})` : '→ libre'}\nPendientes: ${pending().map((p) => `${p.id}${p.from ? ` [desde ${p.from.slice(0, 16)}]` : ''}${fs.existsSync(media(p.id, 'mp4')) ? '' : ' (sin vídeo)'}`).join(', ') || 'ninguna'}`);
   },
   async render() {
     const { render } = await import('./render.mjs');
@@ -74,7 +74,7 @@ const cmds = {
     const slot = flags.slot ?? currentSlot(config.slots), account = await ig.account();
     if (!config.identityConfirmed) throw new Error('Falta confirmar la identidad de la cuenta (data/config.json → identityConfirmed)');
     const reserved = posts().find((p) => p.slot === slot && p.status !== 'published');
-    const post = args[0] ? find(args[0]) : reserved ? find(reserved.id) : pending()[0];
+    const post = args[0] ? find(args[0]) : reserved ? find(reserved.id) : choose(pending());
     if (!post) throw new Error('No hay piezas pendientes');
     const base = `https://raw.githubusercontent.com/${git.repo()}/${git.head()}/media/${post.id}`, urls = { video: `${base}.mp4`, cover: `${base}.jpg` };
     for (const u of Object.values(urls)) { const r = await fetch(u, { method: 'HEAD' }); if (!r.ok) throw new Error(`No accesible (HTTP ${r.status}): ${u}`); }

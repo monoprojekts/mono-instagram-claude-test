@@ -5,6 +5,7 @@ import { buildScene } from '../src/render.mjs';
 import { simulate } from '../src/formats/track.mjs';
 import { shuffleCups } from '../src/formats/cups.mjs';
 import { plan } from '../src/formats/count.mjs';
+import { TRICKS, plain } from '../src/formats/trick.mjs';
 import { rng } from '../src/rng.mjs';
 import { currentSlot } from '../src/cli.mjs';
 import { adCandidates, signals } from '../src/metrics.mjs';
@@ -15,8 +16,9 @@ const all = [
   ...['lilac', 'tusi', 'breathing', 'steps', 'munker', 'ebbinghaus'].map((kind) => ({ format: 'illusion', params: { kind } })),
   { format: 'change' }, { format: 'memory' }, { format: 'count' },
   ...['classic', 'short'].map((preset) => ({ format: 'cups', params: { preset } })),
+  ...Object.keys(TRICKS).map((trick) => ({ format: 'trick', params: { trick } })),
 ];
-for (const p of all) test(`escena ${p.format}/${p.params?.kind ?? p.params?.preset ?? 'base'}: determinista y sin errores en toda su duración`, async () => {
+for (const p of all) test(`escena ${p.format}/${p.params?.kind ?? p.params?.preset ?? p.params?.trick ?? 'base'}: determinista y sin errores en toda su duración`, async () => {
   const a = await buildScene({ id: 't1', ...p }), b = await buildScene({ id: 't1', ...p });
   assert.equal(a.answer, b.answer); assert.equal(a.duration, b.duration);
   assert.ok(a.duration >= 8 && a.duration <= 45, `duración ${a.duration}`);
@@ -86,4 +88,23 @@ test('arranque rápido: la bola roja se ve al menos 0,7 s antes de esconderse (j
       assert.ok(n > 4000, `${p.format}/${p.params?.preset} en ${t} s: ${n} píxeles rojos`);
     }
   }
+});
+// Evalúa «16% of 25», «97 × 96», «100 - 3 - 4»… con aritmética propia, sin usar los datos de la pieza.
+const calc = (s) => { const e = s.replace(/% of/g, '/100*').replace(/×/g, '*').replace(/÷/g, '/'); assert.match(e, /^[\d+\-*/ .]+$/, s); return Number(Function(`return ${e}`)().toFixed(9)); };
+test('trick: todas las operaciones que salen en pantalla son correctas', () => {
+  let checked = 0;
+  for (const [id, tr] of Object.entries(TRICKS)) {
+    for (const p of [tr, tr.you]) assert.equal(calc(p.q), p.a, `${id}: ${p.q}`);
+    assert.equal(plain(tr.show), tr.q); assert.equal(Number(plain(tr.you.fin)), tr.you.a);
+    assert.equal(Number(plain(tr.steps.at(-1)[1])), tr.a, `${id}: el último paso debe ser la respuesta`);
+    for (const l of [...tr.steps.map((s) => s[1]), ...tr.you.how]) for (const eq of plain(l).split(/ {3,}/).filter((q) => q.includes('='))) { const [a, b] = eq.split('='); assert.equal(calc(a), Number(b), `${id}: ${eq}`); checked++; }
+  }
+  assert.ok(checked >= 14, `solo ${checked} operaciones comprobadas`);
+});
+test('trick: las reglas que se afirman valen para todos los casos a los que se refieren', () => {
+  for (let a = 1; a < 100; a++) assert.equal((a * 10 + 5) ** 2, Number(`${a * (a + 1)}25`));
+  for (let a = 1; a <= 100; a++) for (let b = 1; b <= 100; b++) assert.ok(Math.abs((a / 100) * b - (b / 100) * a) < 1e-9);
+  for (let a = 91; a < 100; a++) for (let b = 91; b < 100; b++) assert.equal(a * b, (100 - (100 - a) - (100 - b)) * 100 + (100 - a) * (100 - b));
+  for (let v = 100; v < 1000; v++) if (v % 10) { const [p, q, r] = String(v).split('').map(Number); assert.equal(1000 - v, (9 - p) * 100 + (9 - q) * 10 + (10 - r)); }
+  for (let p = 1; p < 10; p++) for (let q = 0; p + q < 10; q++) assert.equal((p * 10 + q) * 11, Number(`${p}${p + q}${q}`));
 });

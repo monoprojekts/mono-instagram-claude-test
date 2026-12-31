@@ -364,5 +364,115 @@
     "aiLabel": false,
     "realisticAi": false,
     "duration": 17.87
+  },
+  {
+    "id": "018-trick-fives",
+    "number": 18,
+    "format": "trick",
+    "seed": "018-trick-fives",
+    "params": {
+      "trick": "fives",
+      "start": "fast"
+    },
+    "from": "2026-12-31T20:10:00Z",
+    "experiment": "E10",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "35 × 35 in your head, no calculator.\n\nTake the first digit, multiply it by the next number, and write 25 at the end. It works for any number ending in 5 multiplied by itself.\n\nYour turn: what is 85 × 85? Answer in the comments.\n\nSave it, and follow for the next trick.",
+    "hashtags": [
+      "#mentalmath",
+      "#mathtricks",
+      "#braingames"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 20.77
+  },
+  {
+    "id": "019-trick-percent",
+    "number": 19,
+    "format": "trick",
+    "seed": "019-trick-percent",
+    "params": {
+      "trick": "percent",
+      "start": "fast"
+    },
+    "from": "2027-01-01T12:10:00Z",
+    "experiment": "E10",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "16% of 25 looks annoying. 25% of 16 is easy. It is the same number.\n\nA% of B is always B% of A, so pick the easy side.\n\nYour turn: what is 36% of 50? Answer in the comments.\n\nSave it, and follow for the next trick.",
+    "hashtags": [
+      "#mentalmath",
+      "#mathtricks",
+      "#braingames"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 20.77
+  },
+  {
+    "id": "020-trick-hundred",
+    "number": 20,
+    "format": "trick",
+    "seed": "020-trick-hundred",
+    "params": {
+      "trick": "hundred",
+      "start": "fast"
+    },
+    "from": "2027-01-02T16:40:00Z",
+    "experiment": "E10",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "97 × 96 without writing anything down.\n\nSee how far each number is from 100. Take both distances away from 100, then multiply the distances. If that product has one digit, put a 0 in front. It works like this for any two numbers from 91 to 99.\n\nYour turn: what is 95 × 94? Answer in the comments.\n\nSave it, and follow for the next trick.",
+    "hashtags": [
+      "#mentalmath",
+      "#mathtricks",
+      "#braingames"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 22.97
+  },
+  {
+    "id": "021-trick-thousand",
+    "number": 21,
+    "format": "trick",
+    "seed": "021-trick-thousand",
+    "params": {
+      "trick": "thousand",
+      "start": "fast"
+    },
+    "from": "2027-01-03T23:10:00Z",
+    "experiment": "E10",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "1000 minus anything, with no borrowing.\n\nTake every digit from 9 and the last one from 10. If the number ends in zeros, keep them and take the last other digit from 10.\n\nYour turn: what is 1000 - 274? Answer in the comments.\n\nSave it, and follow for the next trick.",
+    "hashtags": [
+      "#mentalmath",
+      "#mathtricks",
+      "#braingames"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 22.97
+  },
+  {
+    "id": "022-trick-eleven",
+    "number": 22,
+    "format": "trick",
+    "seed": "022-trick-eleven",
+    "params": {
+      "trick": "eleven",
+      "start": "fast"
+    },
+    "from": "2027-01-05T02:10:00Z",
+    "experiment": "E10",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "72 × 11 without a calculator.\n\nPull the digits apart, add them, and drop the sum in the middle. If the sum is 10 or more, carry the 1 to the first digit.\n\nYour turn: what is 63 × 11? Answer in the comments.\n\nSave it, and follow for the next trick.",
+    "hashtags": [
+      "#mentalmath",
+      "#mathtricks",
+      "#braingames"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 20.77
   }
 ]

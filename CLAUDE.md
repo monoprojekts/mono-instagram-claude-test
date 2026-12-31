@@ -38,7 +38,7 @@ Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en 
    - `published` / `recovered`: correcto. `slot-used`: ya se publicó en este turno, sigue. `in-progress` / `lost-race`: otra ejecución está en ello, no insistas.
    - Para elegir otra pieza: `publish <id>`. Para ver qué haría: `publish --dry-run`.
 5. `npm run ig -- verify` (código 2 = pieza desaparecida o duplicada: investiga e informa).
-6. **Repón la cola** hasta tener al menos 10 piezas pendientes (2 días): edita `data/cola.json` según lo que digan los datos, sin dos piezas seguidas del mismo formato ni del mismo color de fondo, `npm run ig -- sheet`, **mira las imágenes** de `.tmp/` y luego `npm run ig -- render`.
+6. **Repón la cola** hasta tener al menos 10 piezas pendientes (2 días): edita `data/cola.json` según lo que digan los datos, sin dos piezas seguidas del mismo formato ni del mismo color de fondo, `npm run ig -- sheet`, **mira las imágenes** de `.tmp/` y luego `npm run ig -- render`. Una pieza con `from` (fecha ISO) no sale antes de ese momento y, al llegar, pasa delante de la cola: cuéntala aparte de las 10 y no la muevas.
 7. Si tocaste código: `npm test`. No publiques con pruebas en rojo.
 8. Actualiza la memoria: un aprendizaje solo con datos detrás; cada experimento con su estado.
 9. `npm run ig -- save "Resumen de lo hecho"`.

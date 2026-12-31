@@ -8,6 +8,12 @@ export const mark = (post) => `#${String(post.number).padStart(3, '0')}`;
 export const fullCaption = (post) => `${post.caption.trim()}\n\nTest ${mark(post)}\n${(post.hashtags ?? []).join(' ')}`.trim();
 export const findLive = (media, post) => media.find((m) => new RegExp(`Test ${mark(post)}(?!\\d)`).test(m.caption ?? ''));
 
+/** Siguiente pieza: primero las que tienen fecha (`from`) ya cumplida, con 20 min de margen como los turnos; luego, el orden de la cola. */
+export function choose(list, now = Date.now()) {
+  const due = list.filter((p) => p.from && Date.parse(p.from) <= now + 20 * 6e4).sort((a, b) => Date.parse(a.from) - Date.parse(b.from));
+  return due[0] ?? list.find((p) => !p.from) ?? list[0];
+}
+
 export function validate(post) {
   const c = fullCaption(post), errs = [];
   if (!post.id || !post.number || !post.format) errs.push('faltan id, number o format');
@@ -15,6 +21,7 @@ export function validate(post) {
   if ((c.match(/(^|\s)#[a-z]/gi) ?? []).length > 5) errs.push('más de 5 hashtags');
   if (/@\w/.test(c)) errs.push('la descripción menciona a otra cuenta');
   if (post.poll && (post.commentPrompt || Object.values(post.poll).some((v) => !v || v.length > 25) || !post.poll.option_a || !post.poll.option_b)) errs.push('encuesta no válida');
+  if (post.from !== undefined && !(Date.parse(post.from) > 0)) errs.push('from no es una fecha válida');
   if (post.realisticAi && post.aiLabel !== true) errs.push('contenido realista con IA sin etiqueta');
   return errs;
 }

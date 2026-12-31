@@ -15,6 +15,7 @@ export const FORMATS = {
   cups: () => import('./formats/cups.mjs'),
   memory: () => import('./formats/memory.mjs'),
   count: () => import('./formats/count.mjs'),
+  trick: () => import('./formats/trick.mjs'),
 };
 
 export async function buildScene(post, config = {}) {

@@ -43,6 +43,7 @@ La primera previsión dada al propietario (50–250 seguidores el primer mes) er
 | `cups` | El juego de los vasos | % visto y envíos |
 | `memory` | Memoriza las casillas y detecta la nueva | Comentarios con el nivel |
 | `count` | Cuenta lo que queda en la caja | Comentarios con el número |
+| `trick` | Truco de cálculo mental: reto, truco y «ahora tú». Fondo verde pizarra, solo para esta serie | Guardados y compartidos (E10) |
 
 ## Ritmo
 - **5 reels al día**, uno por ejecución: 02:10, 12:10, 16:40, 20:10 y 23:10 UTC. Cubre de la mañana a la noche en EE. UU. y la tarde y noche en Europa. Decidido con el propietario el 2026-12-31 (empezó en 3), a sabiendas de que gasta más uso de su plan. Subir de 5 exige preguntarle.

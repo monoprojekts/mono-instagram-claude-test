@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { publishPost, validate, fullCaption, findLive } from '../src/publish.mjs';
+import { publishPost, validate, fullCaption, findLive, choose } from '../src/publish.mjs';
 import { IgError } from '../src/ig.mjs';
 
 const post = { id: '001-a', number: 1, format: 'track', caption: 'Hola', hashtags: ['#a', '#b'] };
@@ -89,4 +89,14 @@ test('la encuesta se envía y se valida', async () => {
   await w.run({ post: { ...post, poll } });
   assert.deepEqual(w.containers.c1.p.poll_attachment, poll);
   assert.match(validate({ ...post, poll: { option_a: 'x'.repeat(26), option_b: 'No' } }).join(), /encuesta/);
+});
+test('piezas con fecha: no salen antes, tienen prioridad al llegar y no se pierden si se salta su turno', () => {
+  const q = [{ id: 'a' }, { id: 't2', from: '2027-01-02T16:40:00Z' }, { id: 't1', from: '2027-01-01T12:10:00Z' }, { id: 'b' }], at = (s) => choose(q, Date.parse(s))?.id;
+  assert.equal(at('2027-01-01T02:10:30Z'), 'a');
+  assert.equal(at('2027-01-01T12:10:30Z'), 't1');
+  assert.equal(at('2027-01-01T11:52:00Z'), 't1');
+  assert.equal(at('2027-01-03T00:00:00Z'), 't1');
+  assert.equal(choose([q[1]], Date.parse('2027-01-01T00:00:00Z')).id, 't2');
+  assert.equal(choose([]), undefined);
+  assert.ok(validate({ ...post, from: 'mañana' }).length);
 });
