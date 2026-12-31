@@ -38,7 +38,7 @@ Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en 
    - `published` / `recovered`: correcto. `slot-used`: ya se publicó en este turno, sigue. `in-progress` / `lost-race`: otra ejecución está en ello, no insistas.
    - Para elegir otra pieza: `publish <id>`. Para ver qué haría: `publish --dry-run`.
 5. `npm run ig -- verify` (código 2 = pieza desaparecida o duplicada: investiga e informa).
-6. **Repón la cola** hasta tener al menos 6 piezas pendientes: edita `data/cola.json` según lo que digan los datos, `npm run ig -- sheet`, **mira las imágenes** de `.tmp/` y luego `npm run ig -- render`.
+6. **Repón la cola** hasta tener al menos 10 piezas pendientes (2 días): edita `data/cola.json` según lo que digan los datos, sin dos piezas seguidas del mismo formato ni del mismo color de fondo, `npm run ig -- sheet`, **mira las imágenes** de `.tmp/` y luego `npm run ig -- render`.
 7. Si tocaste código: `npm test`. No publiques con pruebas en rojo.
 8. Actualiza la memoria: un aprendizaje solo con datos detrás; cada experimento con su estado.
 9. `npm run ig -- save "Resumen de lo hecho"`.
@@ -46,10 +46,10 @@ Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en 
 
 **Primera ejecución de cada lunes (UTC):** revisión a fondo. Cierra experimentos, decide el reparto de formatos de la semana, crea al menos un formato o variante nuevos y mira qué funciona en cuentas del nicho con `business_discovery`.
 
-**Turnos:** `a`, `b` y `c` según `data/config.json`. Para una pieza extra deliberada usa `--slot AAAA-MM-DD-x`; no gasta ningún turno normal.
+**Turnos:** cinco al día, `d` 02:10, `a` 12:10, `b` 17:40, `e` 20:10 y `c` 23:10 UTC, según `data/config.json`. Para una pieza extra deliberada usa `--slot AAAA-MM-DD-x`; no gasta ningún turno normal.
 
 ### Tareas programadas
-Creadas el 2026-12-31: tres tareas diarias («Eyes vs Brain · turno a/b/c»), una por turno, cada una en una sesión nueva. No las dupliques. Si cambias los horarios, cambia a la vez las tareas y `data/config.json`. El repositorio se adjunta en los ajustes de cada tarea, y eso solo puede hacerlo el propietario.
+Creadas el 2026-12-31: tres tareas que cubren los cinco turnos, cada ejecución en una sesión nueva: una para `d` y `a` (`10 2,12 * * *`), otra para `b` (`40 17 * * *`) y otra para `e` y `c` (`10 20,23 * * *`). Los turnos `d` y `e` se activan cuando el primer turno autónomo (`a` del 2026-12-31) salga bien; hasta entonces solo corren `a`, `b` y `c`. No las dupliques. Si cambias los horarios, cambia a la vez las tareas y `data/config.json`. El repositorio se adjunta en los ajustes de cada tarea, y eso solo puede hacerlo el propietario.
 
 ## Dónde está cada cosa
 | Ruta | Contenido |

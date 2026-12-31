@@ -12,6 +12,9 @@ export const FORMATS = {
   odd: () => import('./formats/odd.mjs'),
   illusion: () => import('./formats/illusion.mjs'),
   change: () => import('./formats/change.mjs'),
+  cups: () => import('./formats/cups.mjs'),
+  memory: () => import('./formats/memory.mjs'),
+  count: () => import('./formats/count.mjs'),
 };
 
 export async function buildScene(post, config = {}) {

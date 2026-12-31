@@ -29,7 +29,7 @@
     },
     "experiment": "E1",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "There is no green dot in this video. Your brain adds it.\n\nStare at the cross for ten seconds and tell me when you saw it.\n\nWhat is going on: your eyes get tired of the pink, so every gap fills in with its opposite colour, green. The effect is known as the lilac chaser, by Jeremy Hinton.\n\nSave it and try it on someone tonight.\nFollow for a new test every day.",
+    "caption": "There is no green dot in this video. Your brain adds it.\n\nStare at the cross for ten seconds and tell me when you saw it.\n\nWhat is going on: your eyes get tired of the pink, so every gap fills in with its opposite color, green. The effect is known as the lilac chaser, by Jeremy Hinton.\n\nSave it and try it on someone tonight.\nFollow for new tests every day.",
     "hashtags": [
       "#opticalillusion",
       "#braingames",
@@ -40,8 +40,28 @@
     "duration": 19.57
   },
   {
-    "id": "003-odd-eyes",
+    "id": "003-cups-classic",
     "number": 3,
+    "format": "cups",
+    "seed": "003-cups-classic",
+    "params": {
+      "preset": "classic"
+    },
+    "experiment": "E1",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "The oldest game in the book. Three rounds, and the last one has an extra cup.\n\nHow many did you get out of 3? No slow motion, no rewinding.\n\nSend it to the friend who always says \"too easy\".\nFollow for new tests every day.",
+    "hashtags": [
+      "#braingames",
+      "#focustest",
+      "#visualpuzzle"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 27.57
+  },
+  {
+    "id": "004-odd-eyes",
+    "number": 4,
     "format": "odd",
     "seed": "003-odd-eyes",
     "params": {
@@ -50,7 +70,7 @@
     },
     "experiment": "E1",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "One of them is not looking where the others look.\n\nFive levels. Which one stopped you?\n\nSend it to someone with sharper eyes than yours.\nFollow for a new test every day.",
+    "caption": "One of them is not looking where the others look.\n\nFive levels. Which one stopped you?\n\nSend it to someone with sharper eyes than yours.\nFollow for new tests every day.",
     "hashtags": [
       "#braingames",
       "#focustest",
@@ -61,8 +81,26 @@
     "duration": 26.37
   },
   {
-    "id": "004-illusion-breathing",
-    "number": 4,
+    "id": "005-count-cream",
+    "number": 5,
+    "format": "count",
+    "seed": "005-count-cream",
+    "params": {},
+    "experiment": "E1",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "The box starts empty. Some balls go in, some come out.\n\nWrite your number before the reveal. Were you right?\n\nSend it to someone who thinks counting to ten is easy.\nFollow for new tests every day.",
+    "hashtags": [
+      "#braingames",
+      "#focustest",
+      "#visualpuzzle"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 20
+  },
+  {
+    "id": "006-illusion-breathing",
+    "number": 6,
     "format": "illusion",
     "seed": "004-illusion-breathing",
     "params": {
@@ -70,7 +108,7 @@
     },
     "experiment": "E1",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "That square never grows. It only turns.\n\nCover the corners and your brain invents the rest. Did it fool you again at the end, even after you knew?\n\nSend it to someone who won't believe it.\nFollow for a new test every day.",
+    "caption": "That square never grows. It only turns.\n\nCover the corners and your brain invents the rest. Did it fool you again at the end, even after you knew?\n\nSend it to someone who won't believe it.\nFollow for new tests every day.",
     "hashtags": [
       "#opticalillusion",
       "#braingames",
@@ -81,8 +119,8 @@
     "duration": 17.37
   },
   {
-    "id": "005-track-short",
-    "number": 5,
+    "id": "007-track-short",
+    "number": 7,
     "format": "track",
     "seed": "005-track-short-b",
     "params": {
@@ -92,7 +130,7 @@
     },
     "experiment": "E2",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "Nine balls, one round, no second chances.\n\nDid you keep it? Yes or no.\n\nSend it to someone who blinks too much.\nFollow for a new test every day.",
+    "caption": "Nine balls, one round, no second chances.\n\nDid you keep it? Yes or no.\n\nSend it to someone who blinks too much.\nFollow for new tests every day.",
     "hashtags": [
       "#braingames",
       "#focustest",
@@ -103,14 +141,32 @@
     "duration": 13.57
   },
   {
-    "id": "006-change",
-    "number": 6,
+    "id": "008-memory-red",
+    "number": 8,
+    "format": "memory",
+    "seed": "008-memory-red",
+    "params": {},
+    "experiment": "E1",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "Memorize the tiles. Then one more shows up. Which one?\n\nFour levels. Tell me where your memory gave up.\n\nSend it to someone who forgets everything.\nFollow for new tests every day.",
+    "hashtags": [
+      "#braingames",
+      "#focustest",
+      "#visualpuzzle"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 30.47
+  },
+  {
+    "id": "009-change",
+    "number": 9,
     "format": "change",
     "seed": "006-change",
     "params": {},
     "experiment": "E1",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "One thing here changes while you are looking straight at it.\n\nDid you catch it before the reveal? Be honest.\n\nIt is called change blindness: when something changes slowly enough, nothing tells your brain to look there.\n\nSend it to someone who misses everything.\nFollow for a new test every day.",
+    "caption": "One thing here changes while you are looking straight at it.\n\nDid you catch it before the reveal? Be honest.\n\nIt is called change blindness: when something changes slowly enough, nothing tells your brain to look there.\n\nSend it to someone who misses everything.\nFollow for new tests every day.",
     "hashtags": [
       "#braingames",
       "#focustest",
@@ -121,16 +177,16 @@
     "duration": 18.97
   },
   {
-    "id": "007-illusion-tusi",
-    "number": 7,
+    "id": "010-illusion-munker",
+    "number": 10,
     "format": "illusion",
-    "seed": "007-illusion-tusi",
+    "seed": "010-illusion-munker",
     "params": {
-      "kind": "tusi"
+      "kind": "munker"
     },
     "experiment": "E1",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "Nothing in this video turns. Every dot goes back and forth in a straight line.\n\nPick one colour and follow only that one. The wheel disappears.\n\nSave it for the next person who says \"I trust my eyes\".\nFollow for a new test every day.",
+    "caption": "Nine balls, one single color. Only the stripes in front of them change.\n\nHow many colors did you see before the stripes went away?\n\nThis is the Munker effect: your brain mixes each ball with the stripes that cross it.\n\nSave it for the next argument about colors.\nFollow for new tests every day.",
     "hashtags": [
       "#opticalillusion",
       "#braingames",
@@ -138,11 +194,33 @@
     ],
     "aiLabel": false,
     "realisticAi": false,
-    "duration": 18.37
+    "duration": 17.87
   },
   {
-    "id": "008-odd-color",
-    "number": 8,
+    "id": "011-cups-short",
+    "number": 11,
+    "format": "cups",
+    "seed": "011-cups-short",
+    "params": {
+      "preset": "short",
+      "color": "yellow",
+      "hook": "Four cups.\nOne try."
+    },
+    "experiment": "E2",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "Four cups, one round, one try.\n\nWhich cup did you pick?\n\nSend it to someone who blinks too much.\nFollow for new tests every day.",
+    "hashtags": [
+      "#braingames",
+      "#focustest",
+      "#visualpuzzle"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 11.9
+  },
+  {
+    "id": "012-odd-color",
+    "number": 12,
     "format": "odd",
     "seed": "008-odd-color",
     "params": {
@@ -152,7 +230,7 @@
     },
     "experiment": "E3",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "One square is a slightly different colour. Level 5 is mean.\n\nWhat level did you reach? Turn your brightness up first.\n\nSend it to someone who says they are good with colours.\nFollow for a new test every day.",
+    "caption": "One square is a slightly different color. Level 5 is mean.\n\nWhat level did you reach? Turn your brightness up first.\n\nSend it to someone who says they are good with colors.\nFollow for new tests every day.",
     "hashtags": [
       "#braingames",
       "#focustest",
@@ -163,16 +241,16 @@
     "duration": 26.37
   },
   {
-    "id": "009-illusion-steps",
-    "number": 9,
+    "id": "013-illusion-tusi",
+    "number": 13,
     "format": "illusion",
-    "seed": "009-illusion-steps",
+    "seed": "007-illusion-tusi",
     "params": {
-      "kind": "steps"
+      "kind": "tusi"
     },
     "experiment": "E1",
     "audioName": "Eyes vs Brain original sound",
-    "caption": "Yellow or blue: which one moves smoothly?\n\nBoth. Same speed, the whole time. The stripes hide the edges and your brain guesses the rest. Found by Stuart Anstis, who called it the footsteps illusion.\n\nWho did you pick at first?\nFollow for a new test every day.",
+    "caption": "Nothing in this video turns. Every dot goes back and forth in a straight line.\n\nPick one color and follow only that one. The wheel disappears.\n\nSave it for the next person who says \"I trust my eyes\".\nFollow for new tests every day.",
     "hashtags": [
       "#opticalillusion",
       "#braingames",
@@ -181,5 +259,92 @@
     "aiLabel": false,
     "realisticAi": false,
     "duration": 18.37
+  },
+  {
+    "id": "014-count-violet",
+    "number": 14,
+    "format": "count",
+    "seed": "014-count-violet",
+    "params": {
+      "steps": 21,
+      "from": 0.85,
+      "to": 0.3,
+      "color": "yellow",
+      "endColor": "yellow",
+      "hook": "Hard mode.\nCount what stays in."
+    },
+    "experiment": "E1",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "Hard mode: more balls, less time.\n\nWrite your number, then check it. Off by one still counts as wrong.\n\nSend it to someone who is good with numbers.\nFollow for new tests every day.",
+    "hashtags": [
+      "#braingames",
+      "#focustest",
+      "#visualpuzzle"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 21.97
+  },
+  {
+    "id": "015-illusion-steps",
+    "number": 15,
+    "format": "illusion",
+    "seed": "009-illusion-steps",
+    "params": {
+      "kind": "steps"
+    },
+    "experiment": "E1",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "Yellow or blue: which one moves smoothly?\n\nBoth. Same speed, the whole time. The stripes hide the edges and your brain guesses the rest. Found by Stuart Anstis, who called it the footsteps illusion.\n\nWho did you pick at first?\nFollow for new tests every day.",
+    "hashtags": [
+      "#opticalillusion",
+      "#braingames",
+      "#mindtricks"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 18.37
+  },
+  {
+    "id": "016-track-brutal",
+    "number": 16,
+    "format": "track",
+    "seed": "016-track-brutal",
+    "params": {
+      "preset": "brutal",
+      "color": "sky",
+      "hook": "This one is faster.\nKeep the red ball."
+    },
+    "experiment": "E1",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "Same game, faster balls, bigger crowd.\n\nHow many out of 3 this time? Comment your score.\n\nSend it to the person who beat you last time.\nFollow for new tests every day.",
+    "hashtags": [
+      "#braingames",
+      "#focustest",
+      "#visualpuzzle"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 30.97
+  },
+  {
+    "id": "017-illusion-ebbinghaus",
+    "number": 17,
+    "format": "illusion",
+    "seed": "017-illusion-ebbinghaus",
+    "params": {
+      "kind": "ebbinghaus"
+    },
+    "experiment": "E1",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "The red dot never changes size. Only its neighbours do.\n\nEven now that you know, can you make it stop?\n\nIt is a moving version of the Ebbinghaus illusion, studied by Mullen, Blair and Caplovitz.\n\nSend it to someone who won't believe it.\nFollow for new tests every day.",
+    "hashtags": [
+      "#opticalillusion",
+      "#braingames",
+      "#mindtricks"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 17.87
   }
 ]

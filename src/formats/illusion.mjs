@@ -66,6 +66,40 @@ const KINDS = {
       },
     };
   },
+  // Efecto Munker (Hans Munker, 1970): las rayas de delante tiñen bolas idénticas.
+  munker() {
+    const A = 6, B = 11, len = 15.5, h = 14, top = 560, bot = 1420, st = ['#FF2E4C', '#12C24A', '#2F55FF'], ball = '#F7DCA8';
+    const balls = [[300, 720, 0], [540, 720, 1], [780, 720, 2], [300, 990, 1], [540, 990, 2], [780, 990, 0], [300, 1260, 2], [540, 1260, 0], [780, 1260, 1]];
+    return {
+      color: 'yellow', len, cover: 1, bed: { g: 0.7, bpm: 110 }, endTitle: 'Nine balls.\nOne color.', share: 'Send it to someone\nwho saw three colors',
+      events: [{ t: A, type: 'whoosh' }, { t: A + 0.7, type: 'ding' }, { t: B, type: 'whoosh' }],
+      draw(x, t) {
+        bg(x, C.ink);
+        header(x, { label: 'ILLUSION', pillBg: C.cream, pillText: C.ink, color: C.cream, size: 78, title: t < A ? 'How many colors\nare the balls?' : t < B ? 'One. They are all\nthe same.' : 'Stripes back.\nColors back.' });
+        const op = t < A ? 1 : t < B ? 1 - easeOut((t - A) / 0.7) : easeOut((t - B) / 0.7);
+        const lines = (only) => { for (let i = 0, y = top; y < bot; i++, y += h) if (only === undefined || i % 3 === only) { x.fillStyle = st[i % 3]; x.fillRect(80, y, 920, Math.min(h, bot - y)); } };
+        x.globalAlpha = op; lines(); x.globalAlpha = 1;
+        for (const [cx, cy, k] of balls) { disc(x, cx, cy, 104, ball); x.save(); x.beginPath(); x.arc(cx, cy, 105, 0, TAU); x.clip(); x.globalAlpha = op; lines(k); x.restore(); }
+      },
+    };
+  },
+  // Ebbinghaus dinámico (Mullen, Blair y Caplovitz, 2014): el punto central no cambia; su entorno sí.
+  ebbinghaus({ params }) {
+    const A = 6.5, B = 11, len = 15.5, r0 = 92, w = params.speed ?? 0.36;
+    return {
+      color: 'sky', len, cover: 1.4, bed: { g: 0.7, bpm: 104 }, endTitle: 'It never\nchanged size', share: "Send it to someone\nwho won't believe it",
+      events: [{ t: A, type: 'whoosh' }, { t: A + 0.5, type: 'ding' }, { t: B, type: 'whoosh' }],
+      draw(x, t) {
+        bg(x, C.sky);
+        header(x, { label: 'ILLUSION', size: 78, title: t < A ? 'Watch the red dot.\nIs it growing?' : t < B ? 'It never changes.\nLook.' : 'Now it does it\nagain.' });
+        const op = t < A ? 1 : t < B ? 1 - easeOut((t - A) / 0.5) : easeOut((t - B) / 0.5), ph = t * w + 0.3, k = (1 - Math.cos(ph * TAU)) / 2;
+        const drift = Math.sin(ph * TAU) * 110, cx = W / 2 + drift, cy = CY + 30 + drift * 0.55, r = lerp(38, 128, k), d = lerp(r0 + 58, r0 + 175, k);
+        x.globalAlpha = op; for (let i = 0; i < 6; i++) { const a = i / 6 * TAU; disc(x, cx + Math.cos(a) * d, cy + Math.sin(a) * d, r, C.ink); } x.globalAlpha = 1;
+        disc(x, cx, cy, r0, C.red);
+        if (op < 1) { x.globalAlpha = 1 - op; x.strokeStyle = C.cream; x.lineWidth = 10; x.beginPath(); x.arc(cx, cy, r0 + 14, 0, TAU); x.stroke(); x.globalAlpha = 1; }
+      },
+    };
+  },
   // Pasos (Stuart Anstis, 2003): dos bloques a la misma velocidad parecen ir a trompicones sobre las rayas.
   steps({ params }) {
     const A = 6.5, B = 11, len = 16, sw = 44, bw = sw * 4, l = 60, r = 1020, v = params.speed ?? 92;

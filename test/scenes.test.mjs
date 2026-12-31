@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { createCanvas } from '@napi-rs/canvas';
 import { buildScene } from '../src/render.mjs';
 import { simulate } from '../src/formats/track.mjs';
+import { shuffleCups } from '../src/formats/cups.mjs';
+import { plan } from '../src/formats/count.mjs';
 import { rng } from '../src/rng.mjs';
 import { currentSlot } from '../src/cli.mjs';
 import { adCandidates, signals } from '../src/metrics.mjs';
@@ -10,8 +12,9 @@ import { adCandidates, signals } from '../src/metrics.mjs';
 const all = [
   ...['classic', 'short', 'brutal'].map((preset) => ({ format: 'track', params: { preset } })),
   ...['eyes', 'gap', 'moon', 'color'].map((kind) => ({ format: 'odd', params: { kind } })),
-  ...['lilac', 'tusi', 'breathing', 'steps'].map((kind) => ({ format: 'illusion', params: { kind } })),
-  { format: 'change' },
+  ...['lilac', 'tusi', 'breathing', 'steps', 'munker', 'ebbinghaus'].map((kind) => ({ format: 'illusion', params: { kind } })),
+  { format: 'change' }, { format: 'memory' }, { format: 'count' },
+  ...['classic', 'short'].map((preset) => ({ format: 'cups', params: { preset } })),
 ];
 for (const p of all) test(`escena ${p.format}/${p.params?.kind ?? p.params?.preset ?? 'base'}: determinista y sin errores en toda su duración`, async () => {
   const a = await buildScene({ id: 't1', ...p }), b = await buildScene({ id: 't1', ...p });
@@ -49,5 +52,19 @@ test('el primer fotograma ya muestra el juego (nunca un fondo vacío)', async ()
     const s = await buildScene({ id: 't2', ...p }), cv = createCanvas(1080, 1920), x = cv.getContext('2d');
     const ink = (t) => { s.draw(x, t); const d = x.getImageData(80, 560, 920, 860).data; let n = 0; for (let i = 0; i < d.length; i += 400) if (Math.abs(d[i] - d[0]) + Math.abs(d[i + 1] - d[1]) + Math.abs(d[i + 2] - d[2]) > 40) n++; return n; };
     assert.ok(ink(0) > 0.6 * ink(0.8) && ink(0) > 20, `${p.format}/${p.params?.kind ?? ''}: ${ink(0)} frente a ${ink(0.8)}`);
+  }
+});
+test('cups: la respuesta coincide con seguir la bola intercambio a intercambio', () => {
+  for (let s = 0; s < 50; s++) {
+    const { seq, end } = shuffleCups(rng(`c${s}`), 4, 11, s % 4); let at = s % 4;
+    for (const [a, b] of seq) at = at === a ? b : at === b ? a : at;
+    assert.equal(at, end);
+  }
+});
+test('count: el total es la suma real y la caja nunca queda en negativo', () => {
+  for (let s = 0; s < 50; s++) {
+    const { ev, total } = plan(rng(`n${s}`)); let n = 0;
+    for (const e of ev) { n += e.d; assert.ok(n >= 0 && n <= 12); }
+    assert.equal(n, total);
   }
 });

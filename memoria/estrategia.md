@@ -33,11 +33,15 @@
 | `odd` | Encuentra el distinto, 5 niveles | Comentarios con el nivel |
 | `illusion` | Ilusión con comprobación | Envíos y guardados |
 | `change` | Algo cambia muy despacio | Repeticiones |
+| `cups` | El juego de los vasos | % visto y envíos |
+| `memory` | Memoriza las casillas y detecta la nueva | Comentarios con el nivel |
+| `count` | Cuenta lo que queda en la caja | Comentarios con el número |
 
 ## Ritmo
-- **3 reels al día**, uno por ejecución: 12:10, 17:40 y 23:10 UTC. Cubre mañana, mediodía y tarde-noche de EE. UU. y tarde y noche de Europa.
+- **5 reels al día**, uno por ejecución: 02:10, 12:10, 17:40, 20:10 y 23:10 UTC. Cubre de la mañana a la noche en EE. UU. y la tarde y noche en Europa. Decidido con el propietario el 2026-12-31 (empezó en 3), a sabiendas de que gasta más uso de su plan. Subir de 5 exige preguntarle.
+- **Por qué más:** publicar más se asocia con crecer más ([Buffer](https://buffer.com/resources/how-often-to-post-on-instagram/), 2,1 millones de publicaciones: 0,66 % de crecimiento mediano con 10 o más por semana frente a 0,12 % con 1 o 2) y no se vio caída por reel con 11–20 por semana ([Virlo](https://virlo.ai/blog/how-often-should-i-post-on-instagram), 498 cuentas). Por encima de 20 no encontramos datos: lo mide E6.
 - Los estudios de horarios se contradicen entre sí ([Buffer](https://buffer.com/resources/when-is-the-best-time-to-post-on-instagram), [Later](https://later.com/blog/best-time-to-post-on-instagram/)), así que decidirán nuestros datos (E5).
-- 21 piezas por semana dan unas 5 por formato: lo justo para decidir rápido sin saturar una cuenta nueva.
+- 35 piezas por semana entre 7 formatos dan 5 por formato: lo justo para decidir rápido.
 
 ## Reglas de decisión
 Medir con al menos 24 h, mejor 48 h. Con pocas visualizaciones manda la calidad de la señal, por este orden: **compartidos/alcance → % visto → saltos en 3 s → guardados/alcance**.

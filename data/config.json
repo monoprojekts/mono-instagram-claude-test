@@ -2,8 +2,10 @@
   "handle": "eyesvsbrain.daily",
   "identityConfirmed": true,
   "slots": {
+    "d": "02:10",
     "a": "12:10",
     "b": "17:40",
+    "e": "20:10",
     "c": "23:10"
   }
 }
