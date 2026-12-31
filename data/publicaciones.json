@@ -43,9 +43,12 @@
     },
     "experiment": "E1",
     "duration": 26.77,
-    "status": "publishing",
+    "status": "published",
     "slot": "2026-12-31-b",
     "claimedAt": "2026-12-31T16:41:09.897Z",
-    "containerId": "18100247543222128"
+    "containerId": "18100247543222128",
+    "mediaId": "18022423907976351",
+    "permalink": "https://www.instagram.com/reel/DhnrggWAtqS/",
+    "publishedAt": "2026-12-31T16:41:56+0000"
   }
 ]
