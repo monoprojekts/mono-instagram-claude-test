@@ -114,3 +114,7 @@ test('música retirada: publica una sola vez, sin ella; una restricción nunca s
   const r = world(); let n = 0; r.api.createReel = async () => { n++; throw new IgError({ message: 'bloqueo', code: 368 }, 400); };
   await r.run({ post: p }).catch(() => {}); assert.equal(n, 1); assert.ok(r.paused);
 });
+test('el bloqueo de la API por parte de Meta pausa la cuenta y no se reintenta', async () => {
+  const w = world(); let n = 0; w.api.createReel = async () => { n++; throw new IgError({ message: 'API access blocked.', code: 200, error_subcode: 5258005 }, 400); };
+  await w.run({ post: { ...post, audio: { id: '1', title: 'T' } } }).catch(() => {}); assert.equal(n, 1); assert.ok(w.paused);
+});

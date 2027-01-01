@@ -9,7 +9,8 @@ export class IgError extends Error {
 }
 // Señales de restricción o infracción: ante cualquiera, se deja de publicar y se informa.
 //  368 bloqueo temporal por política · 2207050 cuenta restringida · 2207051 acción bloqueada por posible spam
-export const isRestriction = (e) => e?.code === 368 || [2207050, 2207051].includes(e?.subcode);
+//  5258005 acceso a la API bloqueado por Meta («API access blocked»)
+export const isRestriction = (e) => e?.code === 368 || [2207050, 2207051, 5258005].includes(e?.subcode);
 
 async function call(method, path, params = {}, { tries = method === 'GET' ? 3 : 1 } = {}) {
   const url = new URL(`${API}/${path}`), opt = { method, signal: AbortSignal.timeout(60000) };

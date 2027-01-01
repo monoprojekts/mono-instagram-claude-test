@@ -32,7 +32,7 @@ Prioriza crecer rápido por encima de la estética. Publica con alta frecuencia,
 Todo desde `main`. Exporta `IG_COMMIT_TRAILER` si tu entorno exige una firma en los commits.
 
 1. `git checkout main && git pull origin main && npm ci`
-2. `npm run ig -- check` y `npm run ig -- status`. Si falla o está **PAUSADO**, no publiques: informa y termina.
+2. Primero `npm run ig -- status`, que no usa la API. Si está **PAUSADO**, no llames a la API ni publiques: informa del motivo y termina. Si está activo, `npm run ig -- check`; si falla, no publiques: informa y termina.
 3. `npm run ig -- metrics`. Lee `memoria/estrategia.md`, `memoria/experimentos.md`, `memoria/aprendizajes.md` y `memoria/metricas.md`. Si `estrategia.md` tiene una sección «Prioridad ahora», hazla en esta ejecución después de publicar.
 4. `npm run ig -- save "Métricas"` y `npm run ig -- publish`. Publica **una** pieza en el turno actual. Repetir la orden no duplica.
    - `published` / `recovered`: correcto. `slot-used`: ya se publicó en este turno, sigue. `in-progress` / `lost-race`: otra ejecución está en ello, no insistas.
