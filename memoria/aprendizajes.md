@@ -23,7 +23,7 @@
 - En `track`, la respuesta no puede repetirse entre niveles: parece amañado.
 
 ## Público
-Sin conclusiones todavía: ninguna pieza llega a 24 h. Primeras observaciones (2026-12-31, 16:20 UTC, ampliadas a las 20:10):
+Sin conclusiones todavía: solo 001 llega a 24 h. Primeras observaciones (2026-12-31, 16:20 UTC, ampliadas a las 20:10):
 - **Hay un primer reparto y luego se frena.** 001 llegó a 148 cuentas en 1 h 25 min y a 160 a las 3 h; después no creció. 002 llegó a 118 en 1 h 40 min y a 120 a las 4 h. Partían de 0 seguidores.
 - **Saltos en 3 s:** 56 % (001) y 51 % (002). Es lo primero que hay que atacar: ver E7.
 - **% visto:** 44 % (`track`, 31 s) frente a 73 % (`illusion`, 20 s). Puede deberse a la duración y no al formato.
@@ -32,6 +32,8 @@ Sin conclusiones todavía: ninguna pieza llega a 24 h. Primeras observaciones (2
 - **018 (`trick`, 21 s, arranque rápido) a las 3 h:** 102 cuentas, 65 % de saltos, 31 % visto, sin guardados. Es la que más gente salta de las cuatro, aun con arranque rápido. Si 019 repite por encima del 55 %, probar otro gancho en los trucos que aún no han salido, sin cambiar su fecha.
 - **004 (`odd`, ojos, 25 s, arranque rápido) a las 3 h:** 123 cuentas, 35 % de saltos (el más bajo de las cinco primeras), 54 % visto, sin guardados ni compartidos. Saltan menos, pero el reparto inicial es el mismo (102–160 cuentas en las cinco): de momento, retener mejor en los 3 s no ha traído más alcance.
 - **018 a las 6 h:** sin cambios, 102 cuentas y 65 % de saltos.
+- **005 (`count`, 18 s, arranque rápido) a las 10 h:** 106 cuentas, 47 % de saltos, 33 % visto y ninguna interacción. Es corta y aun así se ve poco: la duración por sí sola no explica el % visto.
+- **Primera pieza con 24 h:** 001 cerró con 178 visualizaciones y 162 cuentas, casi lo mismo que a las 3 h (160). En ella, el dato de las 3 h ya anticipaba el de las 24 h.
 - **Seguidores por visualización, según el tipo de cuenta** (cuentas pequeñas y activas, 2026-12-31): juegos visuales `eyetest.daily` 0,06 % y `looktwice.daily` 0,07 %; aprendizaje `learnpython.daily` 0,34 % (117 seguidores, 44 publicaciones desde el 2026-12-11, mediana de 623). **Aprender convertiría unas 5 veces mejor, pero es una sola cuenta** y no sabemos si ya tenía seguidores antes: es una pista, no una conclusión.
 - Lo más visto de `eyetest.daily` es el cálculo mental por rondas: 16.432, 10.815 y 9.130 visualizaciones frente a una mediana de unas 1.850.
 - **El alcance no depende de los saltos, por ahora** (6 piezas, 2027-01-01 05:14 UTC): saltos del 35 % al 65 % y alcance siempre entre 102 y 160 cuentas, con 0 compartidos. `eyetest.daily` pasó de 2.600 visualizaciones por reel en su segundo día. Hipótesis sin comprobar, que solo el propietario puede mirar en la app: (1) «Estado de la cuenta» marca el contenido como no recomendable; (2) el primer reparto va a países de habla hispana y el texto está en inglés. Consultado el 2027-01-01.
