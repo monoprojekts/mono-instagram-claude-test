@@ -118,3 +118,8 @@ test('el bloqueo de la API por parte de Meta pausa la cuenta y no se reintenta',
   const w = world(); let n = 0; w.api.createReel = async () => { n++; throw new IgError({ message: 'API access blocked.', code: 200, error_subcode: 5258005 }, 400); };
   await w.run({ post: { ...post, audio: { id: '1', title: 'T' } } }).catch(() => {}); assert.equal(n, 1); assert.ok(w.paused);
 });
+test('la marca «Reel #NNN» de los personajes también evita duplicados', async () => {
+  const { fullCaption, findLive } = await import('../src/publish.mjs'), duo = { ...post, format: 'duo', number: 23 }, c = fullCaption(duo);
+  assert.match(c, /\n\nReel #023(\n|$)/); assert.doesNotMatch(c, /Test #/); assert.match(fullCaption({ ...post, format: 'track', number: 23 }), /Test #023/);
+  assert.equal(findLive([{ id: 'a', caption: c }], duo)?.id, 'a'); assert.equal(findLive([{ id: 'a', caption: c }], { ...duo, number: 24 }), undefined);
+});

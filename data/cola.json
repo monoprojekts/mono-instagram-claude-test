@@ -502,5 +502,115 @@
     "aiLabel": false,
     "realisticAi": false,
     "duration": 20.77
+  },
+  {
+    "id": "023-duo-night",
+    "number": 23,
+    "format": "duo",
+    "seed": "023-duo-night",
+    "params": {
+      "episode": "night",
+      "start": "fast"
+    },
+    "from": "2027-01-01T20:10:00Z",
+    "experiment": "E12",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "Eye wants to sleep. Brain has other plans.\n\nWhat does yours replay at 3 AM?\n\nSend this to the person who is still awake.\n\nFollow for more Eye & Brain.",
+    "hashtags": [
+      "#relatable",
+      "#3amthoughts",
+      "#overthinking"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 11.17
+  },
+  {
+    "id": "024-duo-scroll",
+    "number": 24,
+    "format": "duo",
+    "seed": "024-duo-scroll",
+    "params": {
+      "episode": "scroll",
+      "start": "fast"
+    },
+    "from": "2027-01-02T12:10:00Z",
+    "experiment": "E12",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "\"One more\" is not a number.\n\nWhat time did you stop last night? Be honest.\n\nSend this to the person who sends you videos at 2 AM.\n\nFollow for more Eye & Brain.",
+    "hashtags": [
+      "#relatable",
+      "#onemorevideo",
+      "#cantsleep"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 12.07
+  },
+  {
+    "id": "025-duo-room",
+    "number": 25,
+    "format": "duo",
+    "seed": "025-duo-room",
+    "params": {
+      "episode": "room",
+      "start": "fast"
+    },
+    "from": "2027-01-02T23:10:00Z",
+    "experiment": "E12",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "You walk in. You stop. You open the fridge.\n\nWhat was the last thing you forgot you were looking for?\n\nSend this to someone who does it every day.\n\nFollow for more Eye & Brain.",
+    "hashtags": [
+      "#relatable",
+      "#brainfog",
+      "#funnyanimation"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 10.03
+  },
+  {
+    "id": "026-duo-phone",
+    "number": 26,
+    "format": "duo",
+    "seed": "026-duo-phone",
+    "params": {
+      "episode": "phone",
+      "start": "fast"
+    },
+    "from": "2027-01-03T16:40:00Z",
+    "experiment": "E12",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "They looked everywhere. Almost.\n\nWhat have you searched for while holding it?\n\nSend this to someone who has definitely done this.\n\nFollow for more Eye & Brain.",
+    "hashtags": [
+      "#relatable",
+      "#lostphone",
+      "#funnyanimation"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 12.2
+  },
+  {
+    "id": "027-duo-names",
+    "number": 27,
+    "format": "duo",
+    "seed": "027-duo-names",
+    "params": {
+      "episode": "names",
+      "start": "fast"
+    },
+    "from": "2027-01-04T02:10:00Z",
+    "experiment": "E12",
+    "audioName": "Eyes vs Brain original sound",
+    "caption": "Face: saved. Shoes: saved. Name: never heard of it.\n\nWhat do you call people when you forget their name?\n\nSend this to your buddy. You know, what's their name.\n\nFollow for more Eye & Brain.",
+    "hashtags": [
+      "#relatable",
+      "#forgetful",
+      "#funnyanimation"
+    ],
+    "aiLabel": false,
+    "realisticAi": false,
+    "duration": 10.63
   }
 ]

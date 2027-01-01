@@ -6,6 +6,7 @@ import { simulate } from '../src/formats/track.mjs';
 import { shuffleCups } from '../src/formats/cups.mjs';
 import { plan } from '../src/formats/count.mjs';
 import { TRICKS, plain } from '../src/formats/trick.mjs';
+import { EPISODES, timing } from '../src/formats/duo.mjs';
 import { rng } from '../src/rng.mjs';
 import { currentSlot } from '../src/cli.mjs';
 import { adCandidates, signals } from '../src/metrics.mjs';
@@ -17,8 +18,9 @@ const all = [
   { format: 'change' }, { format: 'memory' }, { format: 'count' },
   ...['classic', 'short'].map((preset) => ({ format: 'cups', params: { preset } })),
   ...Object.keys(TRICKS).map((trick) => ({ format: 'trick', params: { trick } })),
+  ...Object.keys(EPISODES).map((episode) => ({ format: 'duo', params: { episode } })),
 ];
-for (const p of all) test(`escena ${p.format}/${p.params?.kind ?? p.params?.preset ?? p.params?.trick ?? 'base'}: determinista y sin errores en toda su duración`, async () => {
+for (const p of all) test(`escena ${p.format}/${p.params?.kind ?? p.params?.preset ?? p.params?.trick ?? p.params?.episode ?? 'base'}: determinista y sin errores en toda su duración`, async () => {
   const a = await buildScene({ id: 't1', ...p }), b = await buildScene({ id: 't1', ...p });
   assert.equal(a.answer, b.answer); assert.equal(a.duration, b.duration);
   assert.ok(a.duration >= 8 && a.duration <= 45, `duración ${a.duration}`);
@@ -107,4 +109,15 @@ test('trick: las reglas que se afirman valen para todos los casos a los que se r
   for (let a = 91; a < 100; a++) for (let b = 91; b < 100; b++) assert.equal(a * b, (100 - (100 - a) - (100 - b)) * 100 + (100 - a) * (100 - b));
   for (let v = 100; v < 1000; v++) if (v % 10) { const [p, q, r] = String(v).split('').map(Number); assert.equal(1000 - v, (9 - p) * 100 + (9 - q) * 10 + (10 - r)); }
   for (let p = 1; p < 10; p++) for (let q = 0; p + q < 10; q++) assert.equal((p * 10 + q) * 11, Number(`${p}${p + q}${q}`));
+});
+test('duo: cada frase da tiempo a leerse, cabe en pantalla y el episodio dura de 8 a 15 s', () => {
+  const x = createCanvas(10, 10).getContext('2d'); x.font = '78px RubikX';
+  for (const [id, ep] of Object.entries(EPISODES)) {
+    const b = timing(ep), end = b.at(-1).t + b.at(-1).d; assert.ok(end >= 8 && end <= 15, `${id}: ${end} s`);
+    for (const q of b.filter((v) => v.str)) {
+      assert.ok(q.d >= 0.5 + q.str.split(/\s+/).length * 0.27, `${id}: «${q.str}» dura ${q.d} s`);
+      for (const l of q.str.split('\n')) assert.ok(x.measureText(l).width + 110 <= 960, `${id}: «${l}» no cabe`);
+      assert.ok(q.str.split('\n').length <= 2);
+    }
+  }
 });

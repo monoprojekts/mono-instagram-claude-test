@@ -8,7 +8,12 @@ La primera previsión dada al propietario (50–250 seguidores el primer mes) er
 - Nosotros: unas 165 por reel. A ese nivel, 150 reels al mes dan unos 15 seguidores. Igualando su mediana, unos 160.
 - Estimación honesta: **10–100 el primer mes**; pasar de ahí exige un reel que despegue o un concepto que convierta mejor.
 
-## Apuesta
+## Apuesta en prueba: Ojo y Cerebro (desde el 2027-01-01)
+Los juegos retienen, pero nadie los comparte: 0 compartidos en 782 cuentas alcanzadas. La nueva apuesta son dos personajes propios en escenas de 8 a 15 s en las que la gente se reconoce. Motivo para compartir: «esto eres tú». Motivo para seguir: los personajes vuelven. Es criterio, **todavía sin datos**; se decide con E12. Mientras tanto los juegos siguen en los demás turnos, como comparación.
+
+**Para escribir episodios** (`EPISODES` en `src/formats/duo.mjs`): una situación que le pase a casi todo el mundo, de 5 a 7 frases de 2 a 7 palabras, Ojo sensato y Cerebro liante, remate en la última frase y sin cierre, para que enlace en bucle. Nada de tristeza, insultos ni personas reales. No copiar chistes ni dibujos de otras cuentas.
+
+## Apuesta inicial: juegos
 **Eyes vs Brain**: pruebas visuales de 13 a 31 segundos que se juegan mirando. En inglés, con muy poco texto.
 
 ### Por qué
@@ -44,6 +49,7 @@ La primera previsión dada al propietario (50–250 seguidores el primer mes) er
 | `memory` | Memoriza las casillas y detecta la nueva | Comentarios con el nivel |
 | `count` | Cuenta lo que queda en la caja | Comentarios con el número |
 | `trick` | Truco de cálculo mental: reto, truco y «ahora tú». Fondo verde pizarra, solo para esta serie | Guardados y compartidos (E10) |
+| `duo` | Ojo y Cerebro: escena corta de humor cotidiano | Compartidos (E12) |
 
 ## Ritmo
 - **5 reels al día**, uno por ejecución: 02:10, 12:10, 16:40, 20:10 y 23:10 UTC. Cubre de la mañana a la noche en EE. UU. y la tarde y noche en Europa. Decidido con el propietario el 2026-12-31 (empezó en 3), a sabiendas de que gasta más uso de su plan. Subir de 5 exige preguntarle.

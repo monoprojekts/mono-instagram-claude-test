@@ -5,8 +5,8 @@
 import { isRestriction, sleep as realSleep } from './ig.mjs';
 
 export const mark = (post) => `#${String(post.number).padStart(3, '0')}`;
-export const fullCaption = (post) => `${post.caption.trim()}\n\nTest ${mark(post)}\n${(post.hashtags ?? []).join(' ')}`.trim();
-export const findLive = (media, post) => media.find((m) => new RegExp(`Test ${mark(post)}(?!\\d)`).test(m.caption ?? ''));
+export const fullCaption = (post) => `${post.caption.trim()}\n\n${post.format === 'duo' ? 'Reel' : 'Test'} ${mark(post)}\n${(post.hashtags ?? []).join(' ')}`.trim();
+export const findLive = (media, post) => media.find((m) => new RegExp(`(?:Test|Reel) ${mark(post)}(?!\\d)`).test(m.caption ?? ''));
 
 /** Siguiente pieza: primero las que tienen fecha (`from`) ya cumplida, con 20 min de margen como los turnos; luego, el orden de la cola. */
 export function choose(list, now = Date.now()) {

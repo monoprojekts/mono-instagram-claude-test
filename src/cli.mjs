@@ -89,7 +89,7 @@ const cmds = {
   },
   async verify() {
     const a = await ig.account(), live = await ig.media(a.id, 100), done = posts().filter((p) => p.status === 'published');
-    const lost = done.filter((p) => !live.some((m) => m.id === p.mediaId)).slice(-100), marks = live.map((m) => m.caption?.match(/Test (#\d{3})/)?.[1]).filter(Boolean), dup = marks.filter((m, i) => marks.indexOf(m) !== i);
+    const lost = done.filter((p) => !live.some((m) => m.id === p.mediaId)).slice(-100), marks = live.map((m) => m.caption?.match(/(?:Test|Reel) (#\d{3})/)?.[1]).filter(Boolean), dup = marks.filter((m, i) => marks.indexOf(m) !== i);
     console.log(`En línea: ${live.length} · registradas: ${done.length} · desaparecidas: ${lost.map((p) => p.id).join(', ') || 'ninguna'} · duplicadas: ${dup.join(', ') || 'ninguna'}`);
     if (lost.length || dup.length) process.exitCode = 2;
   },
