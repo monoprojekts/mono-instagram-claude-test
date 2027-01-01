@@ -1,6 +1,6 @@
 {
   "001-track-classic": {
-    "at": "2027-01-01T14:14:17.886Z",
+    "at": "2027-01-01T16:40:56.951Z",
     "views": 178,
     "reach": 162,
     "viewers": 159,
@@ -15,7 +15,7 @@
     "reels_skip_rate": 56.3
   },
   "002-illusion-lilac": {
-    "at": "2027-01-01T14:14:17.886Z",
+    "at": "2027-01-01T16:40:56.951Z",
     "views": 156,
     "reach": 121,
     "viewers": 123,
@@ -30,7 +30,7 @@
     "reels_skip_rate": 51.2
   },
   "003-cups-classic": {
-    "at": "2027-01-01T14:14:17.886Z",
+    "at": "2027-01-01T16:40:56.951Z",
     "views": 136,
     "reach": 118,
     "viewers": 118,
@@ -45,7 +45,7 @@
     "reels_skip_rate": 43.2
   },
   "018-trick-fives": {
-    "at": "2027-01-01T14:14:17.886Z",
+    "at": "2027-01-01T16:40:56.951Z",
     "views": 118,
     "reach": 102,
     "viewers": 99,
@@ -60,7 +60,7 @@
     "reels_skip_rate": 65.3
   },
   "004-odd-eyes": {
-    "at": "2027-01-01T14:14:17.886Z",
+    "at": "2027-01-01T16:40:56.951Z",
     "views": 140,
     "reach": 123,
     "viewers": 124,
@@ -75,7 +75,7 @@
     "reels_skip_rate": 35.7
   },
   "005-count-cream": {
-    "at": "2027-01-01T14:14:17.886Z",
+    "at": "2027-01-01T16:40:56.951Z",
     "views": 124,
     "reach": 106,
     "viewers": 106,
@@ -90,18 +90,18 @@
     "reels_skip_rate": 46.7
   },
   "019-trick-percent": {
-    "at": "2027-01-01T14:14:17.886Z",
-    "views": 73,
-    "reach": 54,
-    "viewers": 55,
+    "at": "2027-01-01T16:40:56.951Z",
+    "views": 84,
+    "reach": 56,
+    "viewers": 57,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "reposts": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 9056,
-    "ig_reels_video_view_total_time": 498080,
-    "reels_skip_rate": 54.5
+    "ig_reels_avg_watch_time": 9312,
+    "ig_reels_video_view_total_time": 540137,
+    "reels_skip_rate": 49.2
   }
 }

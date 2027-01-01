@@ -2,16 +2,16 @@
 
 > Generado por `npm run ig -- metrics`. No editar a mano.
 
-- **Actualizado:** 2027-01-01T14:14:17.886Z
+- **Actualizado:** 2027-01-01T16:40:56.951Z
 - **Seguidores:** 0 (+0 en los últimos 7 días)
 - **Publicaciones:** 7
-- **Últimas 24 h:** views 909 · reach 782 · accounts_engaged 7 · total_interactions 7 · likes 3 · comments 1 · saves 1 · shares 0 · profile_links_taps 0
+- **Últimas 24 h:** views 913 · reach 782 · accounts_engaged 7 · total_interactions 7 · likes 3 · comments 1 · saves 1 · shares 0 · profile_links_taps 0
 
 ## Por pieza
 
 | # | Formato | Publicada | Visualiz. | Alcance | Compart. | Guard. | Me gusta | Coment. | % visto | Saltos 3 s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [019-trick-percent](https://www.instagram.com/reel/DhpxiPjoYpA/) | trick | 2027-01-01T12:12 | 73 | 54 | 0 | 0 | 0 | 0 | 43.6 % | 54.5 |
+| [019-trick-percent](https://www.instagram.com/reel/DhpxiPjoYpA/) | trick | 2027-01-01T12:12 | 84 | 56 | 0 | 0 | 0 | 0 | 44.8 % | 49.2 |
 | [005-count-cream](https://www.instagram.com/reel/DhosvLUB8z-/) | count | 2027-01-01T02:11 | 124 | 106 | 0 | 0 | 0 | 0 | 33.0 % | 46.7 |
 | [004-odd-eyes](https://www.instagram.com/reel/DhoYJL4quHl/) | odd | 2026-12-31T23:11 | 140 | 123 | 0 | 0 | 1 | 0 | 53.2 % | 35.7 |
 | [018-trick-fives](https://www.instagram.com/reel/DhoDhKYsjsG/) | trick | 2026-12-31T20:11 | 118 | 102 | 0 | 0 | 0 | 0 | 30.9 % | 65.3 |
