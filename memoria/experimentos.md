@@ -15,6 +15,7 @@
 | E11 | La música con licencia en tendencia rompe el tope de 100–160 cuentas que tienen todas las piezas con sonido propio | Con música: 006, 008, 010 y 012. Sin ella: 007, 009, 011 y 013. Alternas; no cambiar el orden | Alcance a las 24 h. Funciona si la mediana con música es al menos el doble. Si no hay diferencia, volver al sonido propio. Mirar `audioError` en el historial: significa que salió sin música | **En marcha** desde el 2027-01-01 |
 
 ## Ideas en espera
+- **Idioma:** el mismo juego en español, si E11 no rompe el tope. No antes del 2027-01-04, para no mezclar pruebas.
 - Ilusiones: ceguera inducida por movimiento, café wall, Müller-Lyer en movimiento, Ponzo.
 - Formatos: qué camino es más corto, qué línea llega al final del laberinto, qué cubo encaja.
 - Serie con dificultad acumulada: «Day 1», «Day 2»…
