@@ -37,7 +37,7 @@ Sin conclusiones todavía: solo 001 llega a 24 h. Primeras observaciones (2026-1
 - **018 a las 6 h:** sin cambios, 102 cuentas y 65 % de saltos.
 - **005 (`count`, 18 s, arranque rápido) a las 10 h:** 106 cuentas, 47 % de saltos, 33 % visto y ninguna interacción. Es corta y aun así se ve poco: la duración por sí sola no explica el % visto.
 - **019 (`trick`, 23 s, arranque rápido) a las 4 h 30 min:** 49 % de saltos, 45 % visto, ninguna interacción y solo 56 cuentas, cuando las seis anteriores pasaron de 100 a esa altura o poco después. Salta menos gente que en 018, pero llega a la mitad. Causa desconocida: salió justo antes del bloqueo de la API (12:25 UTC) y es la mañana de Año Nuevo en EE. UU. Mirar si 006 y 023 repiten ese alcance bajo.
-- **002 a las 24 h:** 121 cuentas, las mismas que a las 4 h. Con 001, ya son dos piezas en las que el dato de las 3–4 h anticipa el de las 24 h.
+- **002 a las 24 h:** 121 cuentas, frente a 120 a las 4 h. Con 001, ya son dos piezas en las que el dato de las 3–4 h anticipa el de las 24 h.
 - **Primera pieza con 24 h:** 001 cerró con 178 visualizaciones y 162 cuentas, casi lo mismo que a las 3 h (160). En ella, el dato de las 3 h ya anticipaba el de las 24 h.
 - **Seguidores por visualización, según el tipo de cuenta** (cuentas pequeñas y activas, 2026-12-31): juegos visuales `eyetest.daily` 0,06 % y `looktwice.daily` 0,07 %; aprendizaje `learnpython.daily` 0,34 % (117 seguidores, 44 publicaciones desde el 2026-12-11, mediana de 623). **Aprender convertiría unas 5 veces mejor, pero es una sola cuenta** y no sabemos si ya tenía seguidores antes: es una pista, no una conclusión.
 - Lo más visto de `eyetest.daily` es el cálculo mental por rondas: 16.432, 10.815 y 9.130 visualizaciones frente a una mediana de unas 1.850.
