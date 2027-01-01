@@ -99,6 +99,7 @@
     "duration": 17.77,
     "status": "publishing",
     "slot": "2027-01-01-d",
-    "claimedAt": "2027-01-01T02:11:09.452Z"
+    "claimedAt": "2027-01-01T02:11:09.452Z",
+    "containerId": "18100361570222128"
   }
 ]
