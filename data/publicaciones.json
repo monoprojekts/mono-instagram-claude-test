@@ -104,5 +104,19 @@
     "mediaId": "18105271280265081",
     "permalink": "https://www.instagram.com/reel/DhosvLUB8z-/",
     "publishedAt": "2027-01-01T02:11:42+0000"
+  },
+  {
+    "id": "019-trick-percent",
+    "number": 19,
+    "format": "trick",
+    "params": {
+      "start": "fast",
+      "trick": "percent"
+    },
+    "experiment": "E10",
+    "duration": 20.77,
+    "status": "publishing",
+    "slot": "2027-01-01-a",
+    "claimedAt": "2027-01-01T12:12:02.558Z"
   }
 ]
