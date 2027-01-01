@@ -122,5 +122,26 @@
     "mediaId": "18006565944028606",
     "permalink": "https://www.instagram.com/reel/DhpxiPjoYpA/",
     "publishedAt": "2027-01-01T12:12:53+0000"
+  },
+  {
+    "id": "006-illusion-breathing",
+    "number": 6,
+    "format": "illusion",
+    "params": {
+      "start": "fast",
+      "kind": "breathing"
+    },
+    "experiment": "E1",
+    "duration": 17.37,
+    "audio": {
+      "id": "383297929094165",
+      "title": "Bulletproof",
+      "artist": "La Roux",
+      "volume": 80,
+      "effects": 45
+    },
+    "status": "publishing",
+    "slot": "2027-01-01-b",
+    "claimedAt": "2027-01-01T16:41:32.848Z"
   }
 ]
