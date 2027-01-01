@@ -140,9 +140,12 @@
       "volume": 80,
       "effects": 45
     },
-    "status": "publishing",
+    "status": "published",
     "slot": "2027-01-01-b",
     "claimedAt": "2027-01-01T16:41:32.848Z",
-    "containerId": "18100542761222128"
+    "containerId": "18100542761222128",
+    "mediaId": "18125690489281476",
+    "permalink": "https://www.instagram.com/reel/DhqQWIwBoz4/",
+    "publishedAt": "2027-01-01T16:42:06+0000"
   }
 ]
