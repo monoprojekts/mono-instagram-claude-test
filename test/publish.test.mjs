@@ -100,3 +100,17 @@ test('piezas con fecha: no salen antes, tienen prioridad al llegar y no se pierd
   assert.equal(choose([]), undefined);
   assert.ok(validate({ ...post, from: 'mañana' }).length);
 });
+test('música: se adjunta con sus volúmenes y queda en el historial', async () => {
+  const w = world(), p = { ...post, audioName: 'Propio', audio: { id: '123', title: 'T', artist: 'A' } };
+  assert.equal((await w.run({ post: p })).result, 'published');
+  const q = w.containers.c1.p; assert.deepEqual(q.audio_configuration, { audio_id: '123', audio_volume: 80, video_volume: 45 }); assert.equal(q.audio_name, undefined);
+  assert.equal(w.posts[0].audio.id, '123'); assert.ok(validate({ ...p, audio: { id: 'x', title: 'T' } }).length);
+});
+test('música retirada: publica una sola vez, sin ella; una restricción nunca se reintenta', async () => {
+  const p = { ...post, audioName: 'Propio', audio: { id: '123', title: 'T' } }, w = world(), ok = w.api.createReel;
+  w.api.createReel = async (id, q) => { if (q.audio_configuration) throw new IgError({ message: 'audio', code: 100 }, 400); return ok(id, q); };
+  assert.equal((await w.run({ post: p })).result, 'published');
+  assert.equal(w.published, 1); assert.equal(w.posts[0].audio, undefined); assert.ok(w.posts[0].audioError);
+  const r = world(); let n = 0; r.api.createReel = async () => { n++; throw new IgError({ message: 'bloqueo', code: 368 }, 400); };
+  await r.run({ post: p }).catch(() => {}); assert.equal(n, 1); assert.ok(r.paused);
+});

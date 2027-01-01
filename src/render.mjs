@@ -36,7 +36,7 @@ export async function render(post, outDir = path.join(ROOT, 'media'), config = {
   const tmp = path.join(ROOT, '.tmp'); fs.mkdirSync(tmp, { recursive: true }); fs.mkdirSync(outDir, { recursive: true });
   const wav = path.join(tmp, `${post.id}.wav`), mp4 = path.join(outDir, `${post.id}.mp4`), jpg = path.join(outDir, `${post.id}.jpg`);
   const mix = new Mix(scene.duration);
-  if (scene.bed !== false) mix.bed(rng(`${post.id}-audio`), { to: scene.duration, ...(scene.bed ?? {}) });
+  if (scene.bed !== false && !post.audio) mix.bed(rng(`${post.id}-audio`), { to: scene.duration, ...(scene.bed ?? {}) });
   for (const e of scene.events) mix.play(e);
   fs.writeFileSync(wav, mix.wav());
 

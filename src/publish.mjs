@@ -21,6 +21,7 @@ export function validate(post) {
   if ((c.match(/(^|\s)#[a-z]/gi) ?? []).length > 5) errs.push('más de 5 hashtags');
   if (/@\w/.test(c)) errs.push('la descripción menciona a otra cuenta');
   if (post.poll && (post.commentPrompt || Object.values(post.poll).some((v) => !v || v.length > 25) || !post.poll.option_a || !post.poll.option_b)) errs.push('encuesta no válida');
+  if (post.audio && (!/^\d+$/.test(post.audio.id) || !post.audio.title || [post.audio.volume, post.audio.effects].some((v) => v !== undefined && !(v >= 1 && v <= 100)))) errs.push('música no válida: id, title y volúmenes de 1 a 100');
   if (post.from !== undefined && !(Date.parse(post.from) > 0)) errs.push('from no es una fecha válida');
   if (post.realisticAi && post.aiLabel !== true) errs.push('contenido realista con IA sin etiqueta');
   return errs;
@@ -49,7 +50,7 @@ export async function publishPost({ post, slot, posts, account, api, store, urls
   // Reserva reciente de otra ejecución que puede seguir viva.
   if (rec?.status === 'publishing' && Date.parse(now()) - Date.parse(rec.claimedAt) < 15 * 6e4) return { result: 'in-progress', post: rec };
 
-  if (!rec) { rec = { id: post.id, number: post.number, format: post.format, params: { start: 'fast', ...post.params }, experiment: post.experiment, duration: post.duration }; posts.push(rec); }
+  if (!rec) { rec = { id: post.id, number: post.number, format: post.format, params: { start: 'fast', ...post.params }, experiment: post.experiment, duration: post.duration, ...(post.audio ? { audio: post.audio } : {}) }; posts.push(rec); }
   const live = findLive(await api.media(account.id), post);
   if (live) { rec.slot ??= slot; return finish(live.id, true); }
 
@@ -67,7 +68,15 @@ export async function publishPost({ post, slot, posts, account, api, store, urls
 
   try {
     if (!rec.containerId) {
-      const c = await api.createReel(account.id, { video_url: urls.video, cover_url: urls.cover, caption: fullCaption(post), audio_name: post.audioName, is_ai_generated: post.aiLabel === true ? true : undefined, poll_attachment: post.poll, is_comment_prompt_used: post.commentPrompt === true ? true : undefined });
+      const params = { video_url: urls.video, cover_url: urls.cover, caption: fullCaption(post), audio_name: post.audio ? undefined : post.audioName, audio_configuration: post.audio ? { audio_id: post.audio.id, audio_volume: post.audio.volume ?? 80, video_volume: post.audio.effects ?? 45 } : undefined, is_ai_generated: post.aiLabel === true ? true : undefined, poll_attachment: post.poll, is_comment_prompt_used: post.commentPrompt === true ? true : undefined };
+      let c;
+      try { c = await api.createReel(account.id, params); }
+      catch (e) {
+        // Una pista retirada no debe costar el turno: se publica solo con los efectos propios y queda anotado.
+        if (!post.audio || isRestriction(e)) throw e;
+        log(`La música no se pudo adjuntar (${e.message}); publico sin ella`); rec.audioError = e.message; delete rec.audio;
+        c = await api.createReel(account.id, { ...params, audio_configuration: undefined, audio_name: post.audioName });
+      }
       rec.containerId = c.id;
       store.save(posts, `Guarda el contenedor de ${post.id}`);
     }

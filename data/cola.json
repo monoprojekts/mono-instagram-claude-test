@@ -121,7 +121,14 @@
     ],
     "aiLabel": false,
     "realisticAi": false,
-    "duration": 17.37
+    "duration": 17.37,
+    "audio": {
+      "id": "383297929094165",
+      "title": "Bulletproof",
+      "artist": "La Roux",
+      "volume": 80,
+      "effects": 45
+    }
   },
   {
     "id": "007-track-short",
@@ -164,7 +171,14 @@
     ],
     "aiLabel": false,
     "realisticAi": false,
-    "duration": 28.1
+    "duration": 28.1,
+    "audio": {
+      "id": "1416558626810690",
+      "title": "Runaway (Piano Version)",
+      "artist": "Piano Glow",
+      "volume": 80,
+      "effects": 45
+    }
   },
   {
     "id": "009-change",
@@ -205,7 +219,14 @@
     ],
     "aiLabel": false,
     "realisticAi": false,
-    "duration": 17.87
+    "duration": 17.87,
+    "audio": {
+      "id": "1166275563957646",
+      "title": "Anything Could Happen",
+      "artist": "Ellie Goulding",
+      "volume": 80,
+      "effects": 45
+    }
   },
   {
     "id": "011-cups-short",
@@ -251,7 +272,14 @@
     ],
     "aiLabel": false,
     "realisticAi": false,
-    "duration": 24.97
+    "duration": 24.97,
+    "audio": {
+      "id": "1048449591131661",
+      "title": "Simple Joys",
+      "artist": "Lowtone Music",
+      "volume": 80,
+      "effects": 45
+    }
   },
   {
     "id": "013-illusion-tusi",
