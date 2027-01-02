@@ -2,6 +2,15 @@
 
 **Vigente desde:** 2026-12-31 · **Fase:** 1, descubrir el formato ganador (hasta unas 30 piezas)
 
+## ESTADO: EN REVISIÓN DESDE EL 2027-01-02
+**No publicar nada de la cola actual.** Las tres tareas programadas están desactivadas. El propietario ha pedido hablar antes de seguir y no quiere que el tema de ojos y cerebro sea una condición: fue idea nuestra. Se puede empezar de cero.
+
+- **Resultado de los juegos:** 8 reels medidos, unas 946 cuentas alcanzadas, 0 seguidores, 0 compartidos y 1 guardado. Se abandonan.
+- **No basta con «dar información».** Las curiosidades sueltas tampoco traen seguidores (ver `learnhistory.daily` en `aprendizajes.md`). La diferencia está en si hay un motivo para volver: una afición o una meta que la persona ya tiene.
+- **Propuesta pendiente de confirmar con el propietario:** cambiar a una comunidad con afición previa en la que él tenga datos propios. No construir nada hasta que se hable.
+- **Uso del plan:** el 2027-01-01 fallaron tres turnos; en dos consta `USAGE_LIMIT_REACHED`. El límite lo comparten los otros proyectos del propietario. Al reactivar, menos ejecuciones al día.
+- Hay un borrador de formato informativo en la rama `claude/dazzling-ptolemy-r2b56e`, sin terminar.
+
 ## Previsión (corregida el 2026-12-31)
 La primera previsión dada al propietario (50–250 seguidores el primer mes) era optimista: suponía más visualizaciones de las que tenemos y una conversión mayor que la observada.
 - `eyetest.daily`, casi nuestro concepto: 103 seguidores en 37 días con 68 reels y unas 171.000 visualizaciones. Mediana de unas 1.800 por reel. **0,06 % de conversión: 6 seguidores por cada 10.000 visualizaciones.**
