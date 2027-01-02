@@ -17,6 +17,7 @@ export const FORMATS = {
   count: () => import('./formats/count.mjs'),
   trick: () => import('./formats/trick.mjs'),
   duo: () => import('./formats/duo.mjs'),
+  fact: () => import('./formats/fact.mjs'),
 };
 
 export async function buildScene(post, config = {}) {
@@ -30,6 +31,13 @@ export async function still(post, t, file, config) {
   const cv = createCanvas(W, H), x = cv.getContext('2d');
   scene.draw(x, t ?? scene.cover);
   fs.writeFileSync(file, file.endsWith('.png') ? cv.toBuffer('image/png') : cv.toBuffer('image/jpeg', 92));
+}
+
+/** Carrusel: media/<id>-1.jpg, -2.jpg… en 1080×1350. */
+export async function renderCarousel(post, outDir = path.join(ROOT, 'media'), config = {}) {
+  const { slides } = await FORMATS[post.format](); if (!slides) throw new Error(`El formato ${post.format} no tiene carrusel`);
+  fs.mkdirSync(outDir, { recursive: true });
+  return slides({ params: post.params ?? {}, handle: config.handle ?? null }).map((draw, i) => { const cv = createCanvas(W, 1350), file = path.join(outDir, `${post.id}-${i + 1}.jpg`); draw(cv.getContext('2d')); fs.writeFileSync(file, cv.toBuffer('image/jpeg', 92)); return file; });
 }
 
 export async function render(post, outDir = path.join(ROOT, 'media'), config = {}) {

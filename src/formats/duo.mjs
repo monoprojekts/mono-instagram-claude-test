@@ -4,11 +4,11 @@ import { C, W, H, bg, disc, text, pill, clamp, lerp, easeOut, easeBack } from '.
 
 const PINK = '#FF9DB0', FOLD = '#DB5F7C', LID = '#FFC23D';
 // Gestos de Ojo: lid párpado, p pupila, dx/dy mirada, m boca, red venas. De Cerebro: brow cejas, m boca, lid ojos, dx mirada.
-const E = {
+export const E = {
   calm: { lid: 0.16, p: 1, m: 'flat' }, sleepy: { lid: 0.5, p: 1, m: 'smile' }, asleep: { lid: 0.8, p: 1, m: 'flat' }, wide: { lid: 0, p: 0.55, m: 'o' },
   tired: { lid: 0.42, p: 0.9, m: 'frown', red: 1 }, wired: { lid: 0, p: 0.45, m: 'wavy', red: 1 }, happy: { lid: 0.1, p: 1.15, m: 'smile' }, dead: { lid: 0.45, p: 0.8, m: 'flat', front: 1 },
 };
-const B = {
+export const B = {
   calm: { brow: 0, m: 'smile' }, evil: { brow: 1, m: 'grin' }, happy: { brow: -0.5, m: 'grin' }, blank: { brow: -0.7, m: 'flat', front: 1 }, panic: { brow: -1, m: 'o', arms: 1 }, asleep: { brow: 0, m: 'smile', lid: 1 }, shy: { brow: -0.9, m: 'wavy', away: 1 },
 };
 /** Cada línea: [quién, texto, gesto de Ojo, gesto de Cerebro, extras]. quién: E Ojo, B Cerebro, X alguien fuera de plano, null nadie. */
@@ -53,7 +53,7 @@ function limbs(x, side, up, wob) {
 /** Estira y encoge desde los pies: da vida al que habla. */
 function stage(x, cx, cy, k, fn) { x.save(); x.translate(cx, cy + 260); x.scale(1 - k * 0.5, 1 + k); x.translate(0, -260); fn(); x.restore(); }
 
-function eyeGuy(x, cx, cy, g, { t, talk, k, look }) {
+export function eyeGuy(x, cx, cy, g, { t, talk, k, look }) {
   stage(x, cx, cy, k, () => {
     limbs(x, -1, false, Math.sin(t * 3)); disc(x, 0, 0, 196, C.ink); disc(x, 0, 0, 180, C.cream);
     x.save(); x.beginPath(); x.arc(0, 0, 180, 0, 7); x.clip();
@@ -66,7 +66,7 @@ function eyeGuy(x, cx, cy, g, { t, talk, k, look }) {
   });
 }
 const BLOB = [[-98, -62, 92], [0, -112, 100], [98, -62, 92], [-134, 32, 84], [134, 32, 84], [-66, 92, 90], [66, 92, 90], [0, 0, 130]];
-function brainGuy(x, cx, cy, g, { t, talk, k, look }) {
+export function brainGuy(x, cx, cy, g, { t, talk, k, look }) {
   stage(x, cx, cy, k, () => {
     limbs(x, 1, g.arms, Math.sin(t * (g.arms ? 22 : 3))); for (const [a, b, r] of BLOB) disc(x, a, b, r + 15, C.ink); for (const [a, b, r] of BLOB) disc(x, a, b, r, PINK);
     for (const p of [[0, -205, 14, -165, 0, -118], [-120, -128, -70, -130, -62, -84], [120, -128, 70, -130, 62, -84], [-205, 20, -160, 10, -150, 52], [205, 20, 160, 10, 150, 52], [-110, 150, -96, 112, -124, 92], [110, 150, 96, 112, 124, 92]]) line(x, p, 13, FOLD);
