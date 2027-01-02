@@ -2,7 +2,10 @@
 
 **Vigente desde:** 2026-12-31 · **Fase:** 1, descubrir el formato ganador (hasta unas 30 piezas)
 
-## ESTADO: EN REVISIÓN DESDE EL 2027-01-02
+## ESTADO: EXPERIMENTO CERRADO EL 2027-01-02
+**El propietario lo da por fallido.** Resultado: 9 reels publicados y 0 seguidores en la última lectura. Rechazó también la última propuesta. Las tareas programadas se han eliminado. No publicar, crear tareas ni proponer temas salvo que él lo pida.
+
+### Notas de la revisión previa al cierre
 **No publicar nada de la cola actual.** Las tres tareas programadas están desactivadas. El propietario ha pedido hablar antes de seguir y no quiere que el tema de ojos y cerebro sea una condición: fue idea nuestra. Se puede empezar de cero.
 
 - **Resultado de los juegos:** 8 reels medidos, unas 946 cuentas alcanzadas, 0 seguidores, 0 compartidos y 1 guardado. Se abandonan.

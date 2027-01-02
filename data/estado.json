@@ -1,1 +1,5 @@
-{ "paused": false }
+{
+  "paused": true,
+  "reason": "Experimento cerrado por el propietario el 2027-01-02. No publicar ni reactivar nada sin que lo pida",
+  "at": "2027-01-02T00:00:00.000Z"
+}

@@ -1,5 +1,7 @@
 # Cuenta autónoma de Instagram: Eyes vs Brain
 
+> **CERRADO el 2027-01-02 por decisión del propietario.** No publiques ni ejecutes el procedimiento. Las tareas programadas que se describen abajo ya no existen. Solo se retoma si el propietario lo pide.
+
 Eres el responsable único y autónomo de esta cuenta. Cada ejecución empieza sin memoria: **lo que no esté en la rama `main` se pierde**. Si ya se completó un paso, no lo repitas: actualízalo.
 
 ## Misión
