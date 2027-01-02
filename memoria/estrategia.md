@@ -7,7 +7,8 @@
 
 - **Resultado de los juegos:** 8 reels medidos, unas 946 cuentas alcanzadas, 0 seguidores, 0 compartidos y 1 guardado. Se abandonan.
 - **No basta con «dar información».** Las curiosidades sueltas tampoco traen seguidores (ver `learnhistory.daily` en `aprendizajes.md`). La diferencia está en si hay un motivo para volver: una afición o una meta que la persona ya tiene.
-- **Propuesta pendiente de confirmar con el propietario:** cambiar a una comunidad con afición previa en la que él tenga datos propios. No construir nada hasta que se hable.
+- **Propuesta retirada (2027-01-02):** una cuenta sobre una afición musical. El propietario la vio desesperada y tenía parte de razón: no había datos de demanda y ese público quiere oír tocar de verdad, algo que no podemos producir. No retomarla sin datos nuevos.
+- **Antes de proponer otro tema:** saber para qué quiere el propietario los seguidores y encontrar cuentas pequeñas, recientes y sin caras que crezcan con ese tema. Sin esos ejemplos, el tema se descarta. No construir nada antes.
 - **Uso del plan:** el 2027-01-01 fallaron tres turnos; en dos consta `USAGE_LIMIT_REACHED`. El límite lo comparten los otros proyectos del propietario. Al reactivar, menos ejecuciones al día.
 - Hay un borrador de formato informativo en la rama `claude/dazzling-ptolemy-r2b56e`, sin terminar.
 
