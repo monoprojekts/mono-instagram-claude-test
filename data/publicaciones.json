@@ -147,5 +147,19 @@
     "mediaId": "18125690489281476",
     "permalink": "https://www.instagram.com/reel/DhqQWIwBoz4/",
     "publishedAt": "2027-01-01T16:42:06+0000"
+  },
+  {
+    "id": "023-duo-night",
+    "number": 23,
+    "format": "duo",
+    "params": {
+      "start": "fast",
+      "episode": "night"
+    },
+    "experiment": "E12",
+    "duration": 11.17,
+    "status": "publishing",
+    "slot": "2027-01-02-d",
+    "claimedAt": "2027-01-02T07:09:56.889Z"
   }
 ]
