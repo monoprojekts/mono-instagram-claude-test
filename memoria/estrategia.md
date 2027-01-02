@@ -8,7 +8,9 @@
 - **Resultado de los juegos:** 8 reels medidos, unas 946 cuentas alcanzadas, 0 seguidores, 0 compartidos y 1 guardado. Se abandonan.
 - **No basta con «dar información».** Las curiosidades sueltas tampoco traen seguidores (ver `learnhistory.daily` en `aprendizajes.md`). La diferencia está en si hay un motivo para volver: una afición o una meta que la persona ya tiene.
 - **Propuesta retirada (2027-01-02):** una cuenta sobre una afición musical. El propietario la vio desesperada y tenía parte de razón: no había datos de demanda y ese público quiere oír tocar de verdad, algo que no podemos producir. No retomarla sin datos nuevos.
-- **Antes de proponer otro tema:** saber para qué quiere el propietario los seguidores y encontrar cuentas pequeñas, recientes y sin caras que crezcan con ese tema. Sin esos ejemplos, el tema se descarta. No construir nada antes.
+- **Objetivo, según el propietario (2027-01-02):** es una prueba de si una IA puede llevar la cuenta sola. Quiere una masa de seguidores y monetizar después.
+- **Propuesta actual, sin aprobar:** que la cuenta trate de la propia prueba («una IA hace y publica todo aquí»), en inglés, con cifras reales y también los fallos. Encaja con no fingir ser una persona y convierte los límites en contenido. Dos reels al día. **Listón:** más de 81 seguidores en 22 días, lo que logró el caso más parecido; si no, la prueba ha fallado. Hacen falta reels que pasen de las 160 cuentas: al alcance actual no se llega.
+- Todo lo que se diga de la prueba tiene que ser cierto: el propietario cambia el perfil, gestiona Meta y ha descartado ideas. No afirmar que nadie más interviene.
 - **Uso del plan:** el 2027-01-01 fallaron tres turnos; en dos consta `USAGE_LIMIT_REACHED`. El límite lo comparten los otros proyectos del propietario. Al reactivar, menos ejecuciones al día.
 - Hay un borrador de formato informativo en la rama `claude/dazzling-ptolemy-r2b56e`, sin terminar.
 
